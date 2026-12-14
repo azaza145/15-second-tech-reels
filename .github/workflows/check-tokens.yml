@@ -20,7 +20,7 @@ jobs:
           git config user.name reels-bot; git config user.email reels-bot@users.noreply.github.com
           git add .github/check-result.txt && git commit -qm "Token check result" && git pull -q --rebase && git push
         env:
-          U1: ${{ secrets.IG_USER_ID }}
-          T1: ${{ secrets.IG_TOKEN }}
-          U2: ${{ secrets.IG_USER_ID_Q }}
-          T2: ${{ secrets.IG_TOKEN_Q }}
+          U1: 17841427784250425
+          T1: ${{ secrets.IG_TOKEN || secrets.SON_JETON }}
+          U2: 17841446546791913
+          T2: ${{ secrets.IG_TOKEN_Q || secrets.LE_JETON }}
