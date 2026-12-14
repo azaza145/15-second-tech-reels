@@ -17,7 +17,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: python queue/post.py
         env:
-          IG_USER_ID: 17841427784250425
+          IG_USER_ID: "17841427784250425"
           IG_TOKEN: ${{ secrets.IG_TOKEN || secrets.SON_JETON }}
       - name: Save progress
         run: |
