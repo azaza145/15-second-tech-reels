@@ -1,0 +1,26 @@
+name: Check Instagram tokens (posts nothing)
+on:
+  push:
+    paths: [".github/check-request"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github }
+      - run: |
+          chk() { case "$2" in IG*) H=graph.instagram.com;; *) H=graph.facebook.com;; esac
+            R=$(curl -s "https://$H/v21.0/$1?fields=username&access_token=$2" | python3 -c "import sys,json;d=json.load(sys.stdin);print(d.get('username') or 'ERROR '+d.get('error',{}).get('message','?')[:150])")
+            echo "$3: $H -> $R"; }
+          { date -u; chk "$U1" "$T1" main; chk "$U2" "$T2" quotes; } > .github/check-result.txt
+          cat .github/check-result.txt
+          git config user.name reels-bot; git config user.email reels-bot@users.noreply.github.com
+          git add .github/check-result.txt && git commit -qm "Token check result" && git pull -q --rebase && git push
+        env:
+          U1: ${{ secrets.IG_USER_ID }}
+          T1: ${{ secrets.IG_TOKEN }}
+          U2: ${{ secrets.IG_USER_ID_Q }}
+          T2: ${{ secrets.IG_TOKEN_Q }}
