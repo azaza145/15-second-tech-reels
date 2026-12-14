@@ -1,13 +1,16 @@
-name: Keep Instagram token alive
+name: Keep Instagram tokens alive
 on:
   schedule:
-    - cron: "0 6 * * 1"    # every Monday: extends the 60-day token
+    - cron: "0 6 * * 1"    # every Monday: extends 60-day Instagram-login tokens (system-user tokens never expire)
   workflow_dispatch: {}
 jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_TOKEN}" -o /dev/null && echo refreshed
+          for T in "$T1" "$T2"; do
+            case "$T" in IG*) curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$T" -o /dev/null && echo refreshed;; esac
+          done
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          T1: ${{ secrets.IG_TOKEN }}
+          T2: ${{ secrets.IG_TOKEN_Q }}

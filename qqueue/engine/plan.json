@@ -1,0 +1,9038 @@
+[
+{
+"text": "Travel / changes *you*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 3.3,
+"id": "q0001"
+},
+{
+"text": "Bloom / where you are *planted*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 22.7,
+"id": "q0002"
+},
+{
+"text": "Honest / over *liked*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 12.3,
+"id": "q0003"
+},
+{
+"text": "Close your eyes. / Your future / is *listening*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 4.7,
+"id": "q0004"
+},
+{
+"text": "Discipline / is the *bridge* / between goals and accomplishment.",
+"by": "Jim Rohn",
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 7.6,
+"id": "q0005"
+},
+{
+"text": "Let go / of who / you thought / you had to *be*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 3.7,
+"id": "q0006"
+},
+{
+"text": "No shortcuts. / Just *work*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t16.wav",
+"mstart": 17.2,
+"id": "q0007"
+},
+{
+"text": "You are / *too* much / for the wrong people.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 28.4,
+"id": "q0008"
+},
+{
+"text": "Stay humble. / Work *hard*. / Be *kind*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 38.6,
+"id": "q0009"
+},
+{
+"text": "People change. / Or they *reveal*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 29.7,
+"id": "q0010"
+},
+{
+"text": "Patience / is *strategy*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 23.6,
+"id": "q0011"
+},
+{
+"text": "The mind / is a *garden*. / Pull the weeds.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t08.wav",
+"mstart": 37.4,
+"id": "q0012"
+},
+{
+"text": "A problem / is just / a *puzzle* / with feelings.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 29.6,
+"id": "q0013"
+},
+{
+"text": "Be a *lady* / they write songs about.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 18.1,
+"id": "q0014"
+},
+{
+"text": "Don't chase. / *Attract*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 38.4,
+"id": "q0015"
+},
+{
+"text": "The truth / doesn't need / an *audience*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t05.wav",
+"mstart": 31.1,
+"id": "q0016"
+},
+{
+"text": "Mediocrity / is *contagious*. / So is greatness.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 19.8,
+"id": "q0017"
+},
+{
+"text": "Their highlight reel / is not / your *behind-the-scenes*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t05.wav",
+"mstart": 25.0,
+"id": "q0018"
+},
+{
+"text": "Moonlight / doesn't ask / *permission*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t12.wav",
+"mstart": 15.3,
+"id": "q0019"
+},
+{
+"text": "Small things / are *big* things.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 32.4,
+"id": "q0020"
+},
+{
+"text": "Stop waiting / for the perfect *moment*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 32.6,
+"id": "q0021"
+},
+{
+"text": "I'm not the same person. / I *paid* for the upgrade.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 33.8,
+"id": "q0022"
+},
+{
+"text": "Difficulties strengthen the mind, / as labour does the *body*.",
+"by": "Seneca",
+"g": false,
+"style": "moon",
+"music": "t12.wav",
+"mstart": 18.8,
+"id": "q0023"
+},
+{
+"text": "The best way to predict your future / is to *create* it.",
+"by": "attributed to Abraham Lincoln",
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 2.5,
+"id": "q0024"
+},
+{
+"text": "Sweat / is just / weakness *leaving*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 20.4,
+"id": "q0025"
+},
+{
+"text": "Be gentle / with yourself. / You are doing the best you *can*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t08.wav",
+"mstart": 8.8,
+"id": "q0026"
+},
+{
+"text": "Your peace / is more important / than *proving* a point.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 29.5,
+"id": "q0027"
+},
+{
+"text": "The grind / doesn't care / about your *feelings*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t07.wav",
+"mstart": 23.2,
+"id": "q0028"
+},
+{
+"text": "Words / are *spells*. / Choose them carefully.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t01.wav",
+"mstart": 12.6,
+"id": "q0029"
+},
+{
+"text": "Win in *silence*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 2.9,
+"id": "q0030"
+},
+{
+"text": "Where attention goes, / *energy* flows.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t11.wav",
+"mstart": 37.9,
+"id": "q0031"
+},
+{
+"text": "Stay / a *student*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 8.3,
+"id": "q0032"
+},
+{
+"text": "Win / the *morning*. / Win the day.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 20.3,
+"id": "q0033"
+},
+{
+"text": "Judge / *less*. / Love more.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 19.9,
+"id": "q0034"
+},
+{
+"text": "Beautiful things / grow / in *dark* places.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 5.4,
+"id": "q0035"
+},
+{
+"text": "Count / to *ten*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t01.wav",
+"mstart": 5.6,
+"id": "q0036"
+},
+{
+"text": "Your blessing / is *closer* than you think.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t08.wav",
+"mstart": 14.8,
+"id": "q0037"
+},
+{
+"text": "You attract / what you *are* ready for.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t11.wav",
+"mstart": 6.1,
+"id": "q0038"
+},
+{
+"text": "Be careful / what you water / your dreams *with*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 30.9,
+"id": "q0039"
+},
+{
+"text": "Winter / always turns / to *spring*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t16.wav",
+"mstart": 6.0,
+"id": "q0040"
+},
+{
+"text": "Go / see the *world*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 30.1,
+"id": "q0041"
+},
+{
+"text": "Brick / by *brick*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t08.wav",
+"mstart": 28.7,
+"id": "q0042"
+},
+{
+"text": "It is during our darkest moments / that we must focus / to see the *light*.",
+"by": "attributed to Aristotle",
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 35.8,
+"id": "q0043"
+},
+{
+"text": "The lotus / grows / from the *mud*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 20.3,
+"id": "q0044"
+},
+{
+"text": "The wound / is where the *light* enters.",
+"by": "Rumi",
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 15.0,
+"id": "q0045"
+},
+{
+"text": "Faith / and *work*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 10.3,
+"id": "q0046"
+},
+{
+"text": "At midnight, / masks come *off*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t06.wav",
+"mstart": 30.9,
+"id": "q0047"
+},
+{
+"text": "Sleep / is a *weapon*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 12.5,
+"id": "q0048"
+},
+{
+"text": "Most people / give up *here*.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t02.wav",
+"mstart": 24.6,
+"id": "q0049"
+},
+{
+"text": "I forgive. / I don't *forget*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 21.6,
+"id": "q0050"
+},
+{
+"text": "Respect / is the *bare* minimum.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 18.5,
+"id": "q0051"
+},
+{
+"text": "When opportunity knocks, / be *home*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 27.6,
+"id": "q0052"
+},
+{
+"text": "Delayed gratification / is a *superpower*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 4.1,
+"id": "q0053"
+},
+{
+"text": "The man who moves a mountain / begins by carrying away / *small* stones.",
+"by": "Confucius",
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 13.8,
+"id": "q0054"
+},
+{
+"text": "Not everyone / is meant / to understand your *journey*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t02.wav",
+"mstart": 25.6,
+"id": "q0055"
+},
+{
+"text": "Health / is the real *wealth*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 10.2,
+"id": "q0056"
+},
+{
+"text": "The right people / will never make you *beg*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 24.4,
+"id": "q0057"
+},
+{
+"text": "Find your *why*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t07.wav",
+"mstart": 21.7,
+"id": "q0058"
+},
+{
+"text": "Appear weak when you are *strong*, / and strong when you are weak.",
+"by": "Sun Tzu",
+"g": false,
+"style": "caps",
+"music": "t14.wav",
+"mstart": 29.8,
+"id": "q0059"
+},
+{
+"text": "Promise / *less*. / Deliver more.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 36.3,
+"id": "q0060"
+},
+{
+"text": "Love / over *everything*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 6.6,
+"id": "q0061"
+},
+{
+"text": "Do it / *today*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 38.5,
+"id": "q0062"
+},
+{
+"text": "Vision without action / is a *daydream*.",
+"by": "Japanese proverb",
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 39.3,
+"id": "q0063"
+},
+{
+"text": "Alone / I found / my *loudest* voice.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t02.wav",
+"mstart": 7.3,
+"id": "q0064"
+},
+{
+"text": "Lies / need *details*. / Truth needs nothing.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t04.wav",
+"mstart": 2.8,
+"id": "q0065"
+},
+{
+"text": "The mind / replays / what the heart / can't *delete*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 24.6,
+"id": "q0066"
+},
+{
+"text": "Loss is nothing else / but *change*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 3.9,
+"id": "q0067"
+},
+{
+"text": "Put the phone *down*. / Pick your life up.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t08.wav",
+"mstart": 21.8,
+"id": "q0068"
+},
+{
+"text": "Make it happen. / *Shock* everyone.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 4.5,
+"id": "q0069"
+},
+{
+"text": "Greatness / is a *lot* of small things / done well.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 19.7,
+"id": "q0070"
+},
+{
+"text": "Stay low. / Keep *firing*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 11.8,
+"id": "q0071"
+},
+{
+"text": "Excuses / are lies / you tell *yourself*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 23.5,
+"id": "q0072"
+},
+{
+"text": "Unstoppable.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 22.7,
+"id": "q0073"
+},
+{
+"text": "Time / is the *only* currency / you can't earn back.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 27.2,
+"id": "q0074"
+},
+{
+"text": "You think too much / at night / because you *feel* too much by day.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 15.3,
+"id": "q0075"
+},
+{
+"text": "Breathe. / Then *go* again.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 18.1,
+"id": "q0076"
+},
+{
+"text": "You miss the person, / not the *pain*. / Remember the pain.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 18.7,
+"id": "q0077"
+},
+{
+"text": "When you arise in the morning, / think of what a privilege it is / to be *alive*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 4.8,
+"id": "q0078"
+},
+{
+"text": "One more / *try*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t01.wav",
+"mstart": 7.6,
+"id": "q0079"
+},
+{
+"text": "Celebrate / small *wins*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 23.8,
+"id": "q0080"
+},
+{
+"text": "Your network / is your *net worth*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 30.2,
+"id": "q0081"
+},
+{
+"text": "Every saint has a past, / and every sinner / has a *future*.",
+"by": "Oscar Wilde",
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 20.1,
+"id": "q0082"
+},
+{
+"text": "You're closer / than you *think*.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t05.wav",
+"mstart": 10.8,
+"id": "q0083"
+},
+{
+"text": "Choose / *joy*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t06.wav",
+"mstart": 31.7,
+"id": "q0084"
+},
+{
+"text": "Don't wait / for motivation. / Create *momentum*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 7.2,
+"id": "q0085"
+},
+{
+"text": "If it is not right, / do not do it. / If it is not true, / do not *say* it.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 4.0,
+"id": "q0086"
+},
+{
+"text": "Mean / what you *say*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 32.3,
+"id": "q0087"
+},
+{
+"text": "Today / is a *gift*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 16.6,
+"id": "q0088"
+},
+{
+"text": "Goodnight / to the *old* you.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 7.7,
+"id": "q0089"
+},
+{
+"text": "Social media / is a *museum* / of edited lives.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t08.wav",
+"mstart": 11.8,
+"id": "q0090"
+},
+{
+"text": "Respect / other people's *time*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t15.wav",
+"mstart": 32.5,
+"id": "q0091"
+},
+{
+"text": "Freedom / over *fear*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 4.2,
+"id": "q0092"
+},
+{
+"text": "Some nights / you don't need answers. / You need *sleep*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 35.5,
+"id": "q0093"
+},
+{
+"text": "Believe them / the *first* time.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 6.5,
+"id": "q0094"
+},
+{
+"text": "Where there is love / there is *life*.",
+"by": "Mahatma Gandhi",
+"g": false,
+"style": "remember",
+"music": "t13.wav",
+"mstart": 6.5,
+"id": "q0095"
+},
+{
+"text": "Discipline is remembering / what you *want*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 26.8,
+"id": "q0096"
+},
+{
+"text": "The two most powerful warriors / are *patience* and *time*.",
+"by": "Leo Tolstoy",
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 28.9,
+"id": "q0097"
+},
+{
+"text": "Reputation / is built / in *years*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 18.4,
+"id": "q0098"
+},
+{
+"text": "Give / more than you *take*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 2.6,
+"id": "q0099"
+},
+{
+"text": "Pain / is temporary. / Pride / is *forever*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 14.3,
+"id": "q0100"
+},
+{
+"text": "Reply / with *grace*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 32.3,
+"id": "q0101"
+},
+{
+"text": "Say / *sorry*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 4.0,
+"id": "q0102"
+},
+{
+"text": "Unbothered / looks *expensive*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 28.5,
+"id": "q0103"
+},
+{
+"text": "A closed mouth / gathers no *foot*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 5.8,
+"id": "q0104"
+},
+{
+"text": "Every no / gets you closer / to *yes*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t08.wav",
+"mstart": 19.0,
+"id": "q0105"
+},
+{
+"text": "A tree with strong roots / laughs at *storms*.",
+"by": "Malay proverb",
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 23.2,
+"id": "q0106"
+},
+{
+"text": "Flawed / and *worthy*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 32.1,
+"id": "q0107"
+},
+{
+"text": "Let your plans be dark / and impenetrable as *night*.",
+"by": "Sun Tzu",
+"g": false,
+"style": "typewriter",
+"music": "t11.wav",
+"mstart": 30.6,
+"id": "q0108"
+},
+{
+"text": "They laughed. / Now they *ask* how.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 7.4,
+"id": "q0109"
+},
+{
+"text": "Karma / has no *deadline*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t07.wav",
+"mstart": 30.4,
+"id": "q0110"
+},
+{
+"text": "It's not what you look at that matters, / it's what you *see*.",
+"by": "Henry David Thoreau",
+"g": false,
+"style": "remember",
+"music": "t16.wav",
+"mstart": 34.4,
+"id": "q0111"
+},
+{
+"text": "Mystery / is *attractive*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t07.wav",
+"mstart": 3.5,
+"id": "q0112"
+},
+{
+"text": "They didn't lose you. / They lost / *access* to you.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 9.4,
+"id": "q0113"
+},
+{
+"text": "Ask. / Then *act*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 17.9,
+"id": "q0114"
+},
+{
+"text": "Make your life / a *masterpiece*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 23.6,
+"id": "q0115"
+},
+{
+"text": "Growth / over *ego*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 39.2,
+"id": "q0116"
+},
+{
+"text": "Quiet people / have the *loudest* minds.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t13.wav",
+"mstart": 25.8,
+"id": "q0117"
+},
+{
+"text": "Kindness is the language / which the deaf can hear / and the blind can *see*.",
+"by": "attributed to Mark Twain",
+"g": false,
+"style": "moon",
+"music": "t02.wav",
+"mstart": 19.9,
+"id": "q0118"
+},
+{
+"text": "Rest. / But *return*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t02.wav",
+"mstart": 19.4,
+"id": "q0119"
+},
+{
+"text": "Every new beginning / comes from some other / beginning's *end*.",
+"by": "Seneca",
+"g": false,
+"style": "caps",
+"music": "t12.wav",
+"mstart": 12.4,
+"id": "q0120"
+},
+{
+"text": "Your season / is *coming*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 6.3,
+"id": "q0121"
+},
+{
+"text": "Build / an empire / they can't *ignore*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t12.wav",
+"mstart": 25.8,
+"id": "q0122"
+},
+{
+"text": "Jealousy / is a *compliment* / in disguise.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 34.8,
+"id": "q0123"
+},
+{
+"text": "Some people / can't handle / a man who *knows* his path.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 17.9,
+"id": "q0124"
+},
+{
+"text": "No / is a full *sentence*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t07.wav",
+"mstart": 22.2,
+"id": "q0125"
+},
+{
+"text": "Do not go where the path may lead. / Go instead where there is no path / and leave a *trail*.",
+"by": "attributed to Emerson",
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 10.3,
+"id": "q0126"
+},
+{
+"text": "The story will start *again*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 19.2,
+"id": "q0127"
+},
+{
+"text": "Love yourself / loud enough / that their absence / is *quiet*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 22.4,
+"id": "q0128"
+},
+{
+"text": "Make / *memories*, / not excuses.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t16.wav",
+"mstart": 39.5,
+"id": "q0129"
+},
+{
+"text": "Just / *begin*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 7.3,
+"id": "q0130"
+},
+{
+"text": "Dress / for the life / you *want*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 26.3,
+"id": "q0131"
+},
+{
+"text": "Make / the *call*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 33.9,
+"id": "q0132"
+},
+{
+"text": "Stop *planning*. / Start doing.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 18.6,
+"id": "q0133"
+},
+{
+"text": "Shedding skin / *hurts*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t02.wav",
+"mstart": 37.4,
+"id": "q0134"
+},
+{
+"text": "Knowledge / is *power*. / Applied knowledge / is *more* power.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t11.wav",
+"mstart": 11.9,
+"id": "q0135"
+},
+{
+"text": "Gratitude / turns what we have / into *enough*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 23.6,
+"id": "q0136"
+},
+{
+"text": "Ascend.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t07.wav",
+"mstart": 4.8,
+"id": "q0137"
+},
+{
+"text": "Hope / *anchors* the soul.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 28.3,
+"id": "q0138"
+},
+{
+"text": "Your 30s / are for *becoming*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 3.2,
+"id": "q0139"
+},
+{
+"text": "Second chances / are not / *unlimited*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 26.6,
+"id": "q0140"
+},
+{
+"text": "Manners / cost *nothing*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 9.1,
+"id": "q0141"
+},
+{
+"text": "The price of anything / is the amount of *life* / you exchange for it.",
+"by": "Henry David Thoreau",
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 36.7,
+"id": "q0142"
+},
+{
+"text": "First say to yourself / what you would be; / and then do / what you have to *do*.",
+"by": "Epictetus",
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 10.5,
+"id": "q0143"
+},
+{
+"text": "Why do you stay in prison / when the door / is so wide *open*?",
+"by": "attributed to Rumi",
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 3.9,
+"id": "q0144"
+},
+{
+"text": "You can't control / everything. / Let it *go*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t09.wav",
+"mstart": 23.8,
+"id": "q0145"
+},
+{
+"text": "I stopped explaining. / Now I'm just *winning*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t05.wav",
+"mstart": 7.5,
+"id": "q0146"
+},
+{
+"text": "Believe you can / and you're *halfway* there.",
+"by": "Theodore Roosevelt",
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 29.8,
+"id": "q0147"
+},
+{
+"text": "Results / are the only / *receipt*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t09.wav",
+"mstart": 6.2,
+"id": "q0148"
+},
+{
+"text": "I am / the *thunder*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 16.7,
+"id": "q0149"
+},
+{
+"text": "Ignorance / is *loud*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 16.0,
+"id": "q0150"
+},
+{
+"text": "If you're going through hell, / keep *going*.",
+"by": "attributed to Winston Churchill",
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 31.7,
+"id": "q0151"
+},
+{
+"text": "Act like / you've been here / *before*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t02.wav",
+"mstart": 2.1,
+"id": "q0152"
+},
+{
+"text": "Life / is happening / *right now*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 15.7,
+"id": "q0153"
+},
+{
+"text": "We are all in the gutter, / but some of us / are looking at the *stars*.",
+"by": "Oscar Wilde",
+"g": false,
+"style": "paper",
+"music": "t01.wav",
+"mstart": 21.9,
+"id": "q0154"
+},
+{
+"text": "Tomorrow / you begin / *again*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 16.7,
+"id": "q0155"
+},
+{
+"text": "Fear is a liar / with a very *convincing* voice.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 17.0,
+"id": "q0156"
+},
+{
+"text": "Your parents / are getting *older*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 19.5,
+"id": "q0157"
+},
+{
+"text": "The pain of discipline / weighs *ounces*. / The pain of regret / weighs *tons*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 10.4,
+"id": "q0158"
+},
+{
+"text": "Delays / are not *denials*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 17.8,
+"id": "q0159"
+},
+{
+"text": "Mistakes / are *proof* / you're trying.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 17.9,
+"id": "q0160"
+},
+{
+"text": "Alone? / Yes. / Lonely? / *Never*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 2.6,
+"id": "q0161"
+},
+{
+"text": "Wealth consists not in having great possessions, / but in having few *wants*.",
+"by": "Epictetus",
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 30.7,
+"id": "q0162"
+},
+{
+"text": "Old friends / are *gold*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 16.8,
+"id": "q0163"
+},
+{
+"text": "Cry / if you need to. / Then *rise*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 26.6,
+"id": "q0164"
+},
+{
+"text": "Luck is what happens / when preparation / meets *opportunity*.",
+"by": "Seneca",
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 22.1,
+"id": "q0165"
+},
+{
+"text": "Don't spend money / to impress people / who don't *matter*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 28.6,
+"id": "q0166"
+},
+{
+"text": "Sometimes / the wrong train / takes you to the *right* station.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t15.wav",
+"mstart": 17.7,
+"id": "q0167"
+},
+{
+"text": "Money / magnifies / who you *are*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 27.7,
+"id": "q0168"
+},
+{
+"text": "Purpose / beats *pressure*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t12.wav",
+"mstart": 33.6,
+"id": "q0169"
+},
+{
+"text": "Clap / for *yourself*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t12.wav",
+"mstart": 35.7,
+"id": "q0170"
+},
+{
+"text": "Hustle / in silence. / Let your *success* make the noise.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 21.2,
+"id": "q0171"
+},
+{
+"text": "Respect / those who give you their *time*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 18.7,
+"id": "q0172"
+},
+{
+"text": "The flame that burns twice as bright / burns *half* as long.",
+"by": "Lao Tzu",
+"g": false,
+"style": "caps",
+"music": "t06.wav",
+"mstart": 18.3,
+"id": "q0173"
+},
+{
+"text": "Do what you can, / with what you have, / where you *are*.",
+"by": "Theodore Roosevelt",
+"g": false,
+"style": "paper",
+"music": "t10.wav",
+"mstart": 38.3,
+"id": "q0174"
+},
+{
+"text": "Forgive. / But never *forget* the lesson.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 28.7,
+"id": "q0175"
+},
+{
+"text": "Hope / is a *muscle*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t09.wav",
+"mstart": 4.7,
+"id": "q0176"
+},
+{
+"text": "If you read this / at midnight, / it was *meant* for you.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 27.0,
+"id": "q0177"
+},
+{
+"text": "Red flags / don't turn *green*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 38.3,
+"id": "q0178"
+},
+{
+"text": "You've got / *this*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 9.8,
+"id": "q0179"
+},
+{
+"text": "Boundaries / are a form / of *love*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 23.3,
+"id": "q0180"
+},
+{
+"text": "Trust / the *process*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 36.1,
+"id": "q0181"
+},
+{
+"text": "Broken / crayons / still *color*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 8.7,
+"id": "q0182"
+},
+{
+"text": "Healing. / Growing. / *Glowing*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 24.1,
+"id": "q0183"
+},
+{
+"text": "Not now / doesn't mean / *never*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 11.9,
+"id": "q0184"
+},
+{
+"text": "Unfollow / what doesn't *feed* you.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 29.0,
+"id": "q0185"
+},
+{
+"text": "Strong people / don't put others *down*. / They lift them *up*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 3.6,
+"id": "q0186"
+},
+{
+"text": "Hard work / beats talent / when talent / doesn't *work* hard.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 5.9,
+"id": "q0187"
+},
+{
+"text": "Starting over / is not *failing*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 4.0,
+"id": "q0188"
+},
+{
+"text": "Save this / for the night / you *need* it.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 5.0,
+"id": "q0189"
+},
+{
+"text": "Presence / is the greatest *present*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 17.2,
+"id": "q0190"
+},
+{
+"text": "Opportunity / looks like / *hard work* / in disguise.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 23.5,
+"id": "q0191"
+},
+{
+"text": "Never beg / for a seat / at a table you *built*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 29.2,
+"id": "q0192"
+},
+{
+"text": "What will they say / at your *funeral*?",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 29.8,
+"id": "q0193"
+},
+{
+"text": "Talent / is cheap. / *Dedication* is costly.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t04.wav",
+"mstart": 22.7,
+"id": "q0194"
+},
+{
+"text": "Stay *dangerous*. / Stay kind.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 5.5,
+"id": "q0195"
+},
+{
+"text": "Different / is *good*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 25.7,
+"id": "q0196"
+},
+{
+"text": "Become / *valuable*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t08.wav",
+"mstart": 13.3,
+"id": "q0197"
+},
+{
+"text": "A lion / doesn't lose sleep / over the opinion of *sheep*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 12.6,
+"id": "q0198"
+},
+{
+"text": "Be the change / you wish to see / in the *world*.",
+"by": "attributed to Gandhi",
+"g": false,
+"style": "moon",
+"music": "t05.wav",
+"mstart": 13.7,
+"id": "q0199"
+},
+{
+"text": "Talking / *helps*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 36.9,
+"id": "q0200"
+},
+{
+"text": "Sore today. / *Strong* tomorrow.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 2.4,
+"id": "q0201"
+},
+{
+"text": "Never reveal / your *next* move.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 15.8,
+"id": "q0202"
+},
+{
+"text": "Bloom / in your *own* time.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 26.8,
+"id": "q0203"
+},
+{
+"text": "Not everyone who claps for you / wants you to *win*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 22.5,
+"id": "q0204"
+},
+{
+"text": "What you give / comes *back*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 10.4,
+"id": "q0205"
+},
+{
+"text": "Use the hate / as *fuel*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 32.2,
+"id": "q0206"
+},
+{
+"text": "Be careful who you vent to. / A listener is not always a *friend*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 18.8,
+"id": "q0207"
+},
+{
+"text": "Criticism / from someone / you wouldn't take advice from / is *noise*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 25.2,
+"id": "q0208"
+},
+{
+"text": "Progress / over *perfection*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 5.9,
+"id": "q0209"
+},
+{
+"text": "Solitude / is where / I *meet* myself.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 7.5,
+"id": "q0210"
+},
+{
+"text": "Recharge. / Not *retreat*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 38.2,
+"id": "q0211"
+},
+{
+"text": "Speak only / if it *improves* the silence.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 16.3,
+"id": "q0212"
+},
+{
+"text": "Be patient. / Good things take *time*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t16.wav",
+"mstart": 11.7,
+"id": "q0213"
+},
+{
+"text": "You are allowed / to start *over*. / As many times as it takes.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 9.2,
+"id": "q0214"
+},
+{
+"text": "Show / them. / Don't *tell* them.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 25.1,
+"id": "q0215"
+},
+{
+"text": "Mind your *own* business. / Build your *own* empire.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t05.wav",
+"mstart": 17.9,
+"id": "q0216"
+},
+{
+"text": "The work / *works*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 14.8,
+"id": "q0217"
+},
+{
+"text": "Never chase / love, attention, / or *approval*. / If it isn't given freely, / it isn't worth having.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 9.7,
+"id": "q0218"
+},
+{
+"text": "Collect *moments*, / not things.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t13.wav",
+"mstart": 26.1,
+"id": "q0219"
+},
+{
+"text": "Be loyal / to your *future*, / not your past.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 39.7,
+"id": "q0220"
+},
+{
+"text": "The man who does not read / has no advantage / over the man who *cannot*.",
+"by": "attributed to Mark Twain",
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 8.8,
+"id": "q0221"
+},
+{
+"text": "Strength does not come from physical capacity. / It comes from / an indomitable *will*.",
+"by": "Mahatma Gandhi",
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 25.4,
+"id": "q0222"
+},
+{
+"text": "Let the beauty of what you love / be what you *do*.",
+"by": "attributed to Rumi",
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 31.1,
+"id": "q0223"
+},
+{
+"text": "You can't pour / from an *empty* cup.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 39.9,
+"id": "q0224"
+},
+{
+"text": "Listen / to *understand*, / not to reply.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t09.wav",
+"mstart": 32.8,
+"id": "q0225"
+},
+{
+"text": "It's okay / to ask / for *help*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 34.1,
+"id": "q0226"
+},
+{
+"text": "Life is like riding a bicycle. / To keep your balance / you must keep *moving*.",
+"by": "Albert Einstein",
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 36.3,
+"id": "q0227"
+},
+{
+"text": "Raise your words, / not your voice. / It is rain that grows flowers, / not *thunder*.",
+"by": "attributed to Rumi",
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 31.9,
+"id": "q0228"
+},
+{
+"text": "You can't heal / in the same place / that *broke* you.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 28.1,
+"id": "q0229"
+},
+{
+"text": "Every master / was once / a *disaster*.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t09.wav",
+"mstart": 33.2,
+"id": "q0230"
+},
+{
+"text": "Asking for help / is *strength*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 25.2,
+"id": "q0231"
+},
+{
+"text": "Day 1 / or *one* day.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 36.2,
+"id": "q0232"
+},
+{
+"text": "Doubt kills / more dreams / than *failure* ever will.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 20.5,
+"id": "q0233"
+},
+{
+"text": "Nearly all men can stand adversity, / but if you want to test a man's character, / give him *power*.",
+"by": "attributed to Abraham Lincoln",
+"g": false,
+"style": "remember",
+"music": "t16.wav",
+"mstart": 11.0,
+"id": "q0234"
+},
+{
+"text": "Your future self / is watching you *right now*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t01.wav",
+"mstart": 10.1,
+"id": "q0235"
+},
+{
+"text": "Your ideas / are *seeds*. / Water them.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 10.5,
+"id": "q0236"
+},
+{
+"text": "The pain you feel today / is the *strength* / you feel tomorrow.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t08.wav",
+"mstart": 12.5,
+"id": "q0237"
+},
+{
+"text": "Never let / a bad day / make you feel / like you have a bad *life*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 33.6,
+"id": "q0238"
+},
+{
+"text": "The fault, dear Brutus, / is not in our stars, / but in *ourselves*.",
+"by": "William Shakespeare",
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 23.7,
+"id": "q0239"
+},
+{
+"text": "Comfort zones / are where dreams go / to *die*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t11.wav",
+"mstart": 12.8,
+"id": "q0240"
+},
+{
+"text": "Pace / *yourself*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 2.1,
+"id": "q0241"
+},
+{
+"text": "Courage / is a *decision*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 13.7,
+"id": "q0242"
+},
+{
+"text": "Know yourself and you will win / all *battles*.",
+"by": "Sun Tzu",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 36.4,
+"id": "q0243"
+},
+{
+"text": "Talent hits a target no one else can hit. / Genius hits a target / no one else can *see*.",
+"by": "Arthur Schopenhauer",
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 36.4,
+"id": "q0244"
+},
+{
+"text": "Pain is a teacher / that never asks for *permission*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t16.wav",
+"mstart": 16.3,
+"id": "q0245"
+},
+{
+"text": "Courage / is knowing / what not to *fear*.",
+"by": "Plato",
+"g": false,
+"style": "remember",
+"music": "t08.wav",
+"mstart": 5.2,
+"id": "q0246"
+},
+{
+"text": "The right one / won't need / to be *convinced*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 35.0,
+"id": "q0247"
+},
+{
+"text": "Minimalism / is *freedom*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 34.7,
+"id": "q0248"
+},
+{
+"text": "Purpose / over *paycheck*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 37.5,
+"id": "q0249"
+},
+{
+"text": "Your feed / is your *mind's* diet.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 19.3,
+"id": "q0250"
+},
+{
+"text": "Your limit / is just / your *last* attempt.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t01.wav",
+"mstart": 2.4,
+"id": "q0251"
+},
+{
+"text": "Show up / *on time*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 37.2,
+"id": "q0252"
+},
+{
+"text": "I'd rather be *alone* / than badly accompanied.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 20.2,
+"id": "q0253"
+},
+{
+"text": "A journey of a thousand miles / begins with a single *step*.",
+"by": "Lao Tzu",
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 18.9,
+"id": "q0254"
+},
+{
+"text": "The mystery of human existence / lies not in just staying alive, / but in finding something / to live *for*.",
+"by": "Fyodor Dostoevsky",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 11.3,
+"id": "q0255"
+},
+{
+"text": "Learn / a *skill*. / Change your life.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 27.1,
+"id": "q0256"
+},
+{
+"text": "Respected / over *popular*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 4.5,
+"id": "q0257"
+},
+{
+"text": "No man is free / who is not master / of *himself*.",
+"by": "Epictetus",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 3.0,
+"id": "q0258"
+},
+{
+"text": "When everything seems to be going against you, / remember that the airplane / takes off *against* the wind.",
+"by": "attributed to Henry Ford",
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 7.4,
+"id": "q0259"
+},
+{
+"text": "Be so good / they can't *ignore* you.",
+"by": "Steve Martin",
+"g": false,
+"style": "caps",
+"music": "t16.wav",
+"mstart": 36.6,
+"id": "q0260"
+},
+{
+"text": "What breaks you / *builds* you.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 37.0,
+"id": "q0261"
+},
+{
+"text": "You get what you *tolerate*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t01.wav",
+"mstart": 13.8,
+"id": "q0262"
+},
+{
+"text": "To be yourself / in a world that is constantly trying / to make you something else / is the greatest *accomplishment*.",
+"by": "attributed to Emerson",
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 6.1,
+"id": "q0263"
+},
+{
+"text": "Think / for *yourself*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t13.wav",
+"mstart": 11.6,
+"id": "q0264"
+},
+{
+"text": "Your calm / is a *superpower*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 31.9,
+"id": "q0265"
+},
+{
+"text": "A mind / that is stretched / never returns to its *original* size.",
+"by": "Oliver Wendell Holmes Sr.",
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 22.6,
+"id": "q0266"
+},
+{
+"text": "Your silence / can't be *misquoted*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 24.1,
+"id": "q0267"
+},
+{
+"text": "Write it *down*. / Make it real.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 32.4,
+"id": "q0268"
+},
+{
+"text": "Empathy / is a *skill*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 6.2,
+"id": "q0269"
+},
+{
+"text": "Heartbreak / is just your heart / making room for *better*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 38.1,
+"id": "q0270"
+},
+{
+"text": "Real charity / has *no* camera.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 28.8,
+"id": "q0271"
+},
+{
+"text": "Adventure / is *waiting*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 14.8,
+"id": "q0272"
+},
+{
+"text": "Prepared / beats *lucky*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 21.4,
+"id": "q0273"
+},
+{
+"text": "Faith / over *fear*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t12.wav",
+"mstart": 6.4,
+"id": "q0274"
+},
+{
+"text": "Stars / can't shine / without *darkness*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 21.7,
+"id": "q0275"
+},
+{
+"text": "Compassion / is *strength*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t13.wav",
+"mstart": 37.4,
+"id": "q0276"
+},
+{
+"text": "And still, / I *rise*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 26.6,
+"id": "q0277"
+},
+{
+"text": "The universe / rewards / *action*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 7.8,
+"id": "q0278"
+},
+{
+"text": "The happiness of your life / depends upon / the quality of your *thoughts*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 27.2,
+"id": "q0279"
+},
+{
+"text": "Loving yourself / isn't vanity. / It's *sanity*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 32.3,
+"id": "q0280"
+},
+{
+"text": "Rain / sounds like / *peace*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 33.7,
+"id": "q0281"
+},
+{
+"text": "Read / more *books* / than you scroll posts.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 28.4,
+"id": "q0282"
+},
+{
+"text": "Everything we hear is an opinion, / not a *fact*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 7.5,
+"id": "q0283"
+},
+{
+"text": "Time is the wisest *counselor* of all.",
+"by": "Pericles",
+"g": false,
+"style": "moon",
+"music": "t14.wav",
+"mstart": 33.4,
+"id": "q0284"
+},
+{
+"text": "The darkest hour / is just before the *dawn*.",
+"by": "Thomas Fuller",
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 11.6,
+"id": "q0285"
+},
+{
+"text": "Darkness / is just / light *waiting*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t02.wav",
+"mstart": 17.3,
+"id": "q0286"
+},
+{
+"text": "Kindness / is free. / Sprinkle it *everywhere*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t11.wav",
+"mstart": 10.0,
+"id": "q0287"
+},
+{
+"text": "Your thoughts / are not *facts*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t06.wav",
+"mstart": 4.4,
+"id": "q0288"
+},
+{
+"text": "You see / what you *look* for.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 28.7,
+"id": "q0289"
+},
+{
+"text": "The moon / is proof / you can be *whole* / even in phases.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t10.wav",
+"mstart": 2.9,
+"id": "q0290"
+},
+{
+"text": "See it. / Believe it. / *Become* it.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 35.5,
+"id": "q0291"
+},
+{
+"text": "I gave you my *best*. / You gave me a *lesson*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 14.6,
+"id": "q0292"
+},
+{
+"text": "You were not late. / You were *rehearsing*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 28.9,
+"id": "q0293"
+},
+{
+"text": "The quiet ones / are usually *planning*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 24.5,
+"id": "q0294"
+},
+{
+"text": "Feed / your *focus*. / Starve your distractions.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 37.4,
+"id": "q0295"
+},
+{
+"text": "Ideas / are *worthless* / without execution.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t06.wav",
+"mstart": 5.3,
+"id": "q0296"
+},
+{
+"text": "Your purpose / is *bigger* / than your fear.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 26.9,
+"id": "q0297"
+},
+{
+"text": "Someone needs / to hear this / *today*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t08.wav",
+"mstart": 9.9,
+"id": "q0298"
+},
+{
+"text": "Visualize. / Then *execute*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 33.7,
+"id": "q0299"
+},
+{
+"text": "Know thyself.",
+"by": "Temple of Apollo at Delphi",
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 19.9,
+"id": "q0300"
+},
+{
+"text": "Everyone / you meet / knows something / you *don't*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 33.0,
+"id": "q0301"
+},
+{
+"text": "The answer / will *come*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 31.6,
+"id": "q0302"
+},
+{
+"text": "Energy / doesn't *lie*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 4.7,
+"id": "q0303"
+},
+{
+"text": "Keep your eyes on the stars, / and your feet on the *ground*.",
+"by": "Theodore Roosevelt",
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 29.5,
+"id": "q0304"
+},
+{
+"text": "Your focus / is your *power*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 25.7,
+"id": "q0305"
+},
+{
+"text": "The only real failure / is *not* trying.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t09.wav",
+"mstart": 16.7,
+"id": "q0306"
+},
+{
+"text": "That which does not kill us / makes us *stronger*.",
+"by": "Friedrich Nietzsche",
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 32.9,
+"id": "q0307"
+},
+{
+"text": "Start / before / you're *ready*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 15.1,
+"id": "q0308"
+},
+{
+"text": "Become the version / of yourself / that *scares* them.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t09.wav",
+"mstart": 36.6,
+"id": "q0309"
+},
+{
+"text": "Anxiety / is the dizziness / of *freedom*.",
+"by": "Søren Kierkegaard",
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 14.2,
+"id": "q0310"
+},
+{
+"text": "Rest / is productive / too.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t11.wav",
+"mstart": 7.8,
+"id": "q0311"
+},
+{
+"text": "Lonely nights / build *loud* mornings.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 9.2,
+"id": "q0312"
+},
+{
+"text": "You can't wake up / someone / who is pretending to *sleep*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 6.6,
+"id": "q0313"
+},
+{
+"text": "Weird / is *wonderful*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 26.8,
+"id": "q0314"
+},
+{
+"text": "The quiet / is *not* empty.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 9.3,
+"id": "q0315"
+},
+{
+"text": "Sell your cleverness / and buy *bewilderment*.",
+"by": "attributed to Rumi",
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 19.1,
+"id": "q0316"
+},
+{
+"text": "Say yes / to *new*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t07.wav",
+"mstart": 25.7,
+"id": "q0317"
+},
+{
+"text": "Your word / is your *bond*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 19.1,
+"id": "q0318"
+},
+{
+"text": "For every minute you are angry / you lose sixty seconds / of *happiness*.",
+"by": "attributed to Emerson",
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 24.6,
+"id": "q0319"
+},
+{
+"text": "Train your mind / to see the *good* in everything.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 6.0,
+"id": "q0320"
+},
+{
+"text": "Good things / come / to those who *work*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t09.wav",
+"mstart": 24.6,
+"id": "q0321"
+},
+{
+"text": "Patterns / don't *lie*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 3.2,
+"id": "q0322"
+},
+{
+"text": "You won't / find yourself. / You *create* yourself.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t08.wav",
+"mstart": 27.8,
+"id": "q0323"
+},
+{
+"text": "Not every thought / deserves / your *attention*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 34.4,
+"id": "q0324"
+},
+{
+"text": "The higher we soar, / the smaller we appear / to those who cannot *fly*.",
+"by": "Friedrich Nietzsche",
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 14.7,
+"id": "q0325"
+},
+{
+"text": "Love / what you *do*. / Or change it.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 39.9,
+"id": "q0326"
+},
+{
+"text": "Don't explain your philosophy. / *Embody* it.",
+"by": "Epictetus",
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 20.4,
+"id": "q0327"
+},
+{
+"text": "Stop romanticizing / the people / who *drained* you.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 7.4,
+"id": "q0328"
+},
+{
+"text": "Luck / is *earned*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 12.4,
+"id": "q0329"
+},
+{
+"text": "Tomorrow / needs *you*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 21.2,
+"id": "q0330"
+},
+{
+"text": "Pain / changes people.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 21.1,
+"id": "q0331"
+},
+{
+"text": "While we wait for life, / life *passes*.",
+"by": "Seneca",
+"g": false,
+"style": "moon",
+"music": "t14.wav",
+"mstart": 19.3,
+"id": "q0332"
+},
+{
+"text": "A goal / without a *plan* / is just a wish.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 27.6,
+"id": "q0333"
+},
+{
+"text": "Less / but *better*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 18.5,
+"id": "q0334"
+},
+{
+"text": "Truth / over *comfort*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 26.9,
+"id": "q0335"
+},
+{
+"text": "Comfort / is the slowest way / to *die*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t16.wav",
+"mstart": 33.6,
+"id": "q0336"
+},
+{
+"text": "How much time he gains / who does not look / to see what his neighbour *says*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "remember",
+"music": "t08.wav",
+"mstart": 3.7,
+"id": "q0337"
+},
+{
+"text": "Your feelings / are *valid*. / Your reactions / are your *choice*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t12.wav",
+"mstart": 10.2,
+"id": "q0338"
+},
+{
+"text": "Healed people / *heal* people.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 11.9,
+"id": "q0339"
+},
+{
+"text": "Focus on the *step*, / not the whole staircase.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t11.wav",
+"mstart": 35.8,
+"id": "q0340"
+},
+{
+"text": "Move / in silence.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t06.wav",
+"mstart": 36.2,
+"id": "q0341"
+},
+{
+"text": "Not every storm comes to disrupt your life. / Some come to clear your *path*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 11.4,
+"id": "q0342"
+},
+{
+"text": "The goal is not to be better than anyone. / It is to be better than *yesterday*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 6.1,
+"id": "q0343"
+},
+{
+"text": "Firm handshake. / *Clear* voice.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 4.1,
+"id": "q0344"
+},
+{
+"text": "Begin at once to live.",
+"by": "Seneca",
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 38.2,
+"id": "q0345"
+},
+{
+"text": "Your circle / should *clap* / when you win.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 24.9,
+"id": "q0346"
+},
+{
+"text": "Buy *assets*. / Not attention.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 6.6,
+"id": "q0347"
+},
+{
+"text": "Peace / begins with a *no*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 18.3,
+"id": "q0348"
+},
+{
+"text": "Every man takes the limits / of his own field of vision / for the limits of the *world*.",
+"by": "Arthur Schopenhauer",
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 36.6,
+"id": "q0349"
+},
+{
+"text": "Lost time / is never found *again*.",
+"by": "Benjamin Franklin",
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 2.7,
+"id": "q0350"
+},
+{
+"text": "Say / what you *mean*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 12.6,
+"id": "q0351"
+},
+{
+"text": "He is a wise man / who does not grieve / for the things he has not, / but *rejoices* for those he has.",
+"by": "Epictetus",
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 33.9,
+"id": "q0352"
+},
+{
+"text": "Haters / are *confused* admirers.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 8.1,
+"id": "q0353"
+},
+{
+"text": "The answer / is usually / *simple*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t14.wav",
+"mstart": 18.3,
+"id": "q0354"
+},
+{
+"text": "Read people / by their *actions*, / not their words.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 30.0,
+"id": "q0355"
+},
+{
+"text": "Your softness / is not *weakness*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t06.wav",
+"mstart": 29.4,
+"id": "q0356"
+},
+{
+"text": "Do I not destroy my enemies / when I make them my *friends*?",
+"by": "attributed to Abraham Lincoln",
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 10.4,
+"id": "q0357"
+},
+{
+"text": "Stay broke / or stay *focused*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 4.7,
+"id": "q0358"
+},
+{
+"text": "You are *enough*. / You were always enough.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 19.9,
+"id": "q0359"
+},
+{
+"text": "Normal / is *overrated*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t05.wav",
+"mstart": 9.6,
+"id": "q0360"
+},
+{
+"text": "The secret of getting ahead / is getting *started*.",
+"by": "attributed to Mark Twain",
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 14.2,
+"id": "q0361"
+},
+{
+"text": "Slow *down*. / You're missing it.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t04.wav",
+"mstart": 29.1,
+"id": "q0362"
+},
+{
+"text": "Our greatest weakness / lies in giving *up*.",
+"by": "Thomas Edison",
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 15.7,
+"id": "q0363"
+},
+{
+"text": "Legacy / over *likes*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 16.6,
+"id": "q0364"
+},
+{
+"text": "Let them talk. / Your results will *answer*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t07.wav",
+"mstart": 9.1,
+"id": "q0365"
+},
+{
+"text": "Early mornings. / Late nights. / *Quiet* work.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t07.wav",
+"mstart": 39.1,
+"id": "q0366"
+},
+{
+"text": "Fall seven times. / Stand up *eight*.",
+"by": "Japanese proverb",
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 4.6,
+"id": "q0367"
+},
+{
+"text": "The only true wisdom / is in knowing / you know *nothing*.",
+"by": "Socrates",
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 15.9,
+"id": "q0368"
+},
+{
+"text": "If something feels *off*, / it is.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 8.8,
+"id": "q0369"
+},
+{
+"text": "A smooth sea / never made / a skilled *sailor*.",
+"by": "English proverb",
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 16.8,
+"id": "q0370"
+},
+{
+"text": "Done / is better / than *perfect*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t12.wav",
+"mstart": 10.6,
+"id": "q0371"
+},
+{
+"text": "I didn't change. / I *woke* up.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t02.wav",
+"mstart": 21.6,
+"id": "q0372"
+},
+{
+"text": "Consistency / looks boring / until it *pays*.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t07.wav",
+"mstart": 31.6,
+"id": "q0373"
+},
+{
+"text": "Some people / leave / so better people / can *arrive*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 38.6,
+"id": "q0374"
+},
+{
+"text": "They copy the *outfit*. / They can't copy the *mind*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 19.9,
+"id": "q0375"
+},
+{
+"text": "The unexamined life / is not worth *living*.",
+"by": "Socrates",
+"g": false,
+"style": "paper",
+"music": "t08.wav",
+"mstart": 15.6,
+"id": "q0376"
+},
+{
+"text": "Create / more than you *consume*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 17.4,
+"id": "q0377"
+},
+{
+"text": "Your Sunday / decides / your *week*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 22.1,
+"id": "q0378"
+},
+{
+"text": "New me? / No. / *Real* me.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t08.wav",
+"mstart": 16.3,
+"id": "q0379"
+},
+{
+"text": "Stay away / from people / who make you feel *hard* to love.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 17.0,
+"id": "q0380"
+},
+{
+"text": "The best revenge / is *no* reaction.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 8.0,
+"id": "q0381"
+},
+{
+"text": "Rise / and *grind*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 12.8,
+"id": "q0382"
+},
+{
+"text": "Same mistake twice / is a *choice*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 39.2,
+"id": "q0383"
+},
+{
+"text": "Respect / walks away / from what disrespects it.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 19.6,
+"id": "q0384"
+},
+{
+"text": "Knowing others is intelligence. / Knowing yourself / is true *wisdom*.",
+"by": "Lao Tzu",
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 19.0,
+"id": "q0385"
+},
+{
+"text": "You. / Are the only one who can *stop* you.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 33.6,
+"id": "q0386"
+},
+{
+"text": "Sacrifice now. / *Enjoy* later.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t12.wav",
+"mstart": 31.2,
+"id": "q0387"
+},
+{
+"text": "Calm mind. / *Dangerous* focus.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 16.0,
+"id": "q0388"
+},
+{
+"text": "Your quirks / are your *signature*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 12.2,
+"id": "q0389"
+},
+{
+"text": "Let go / or be *dragged*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 14.2,
+"id": "q0390"
+},
+{
+"text": "Regret / is heavier / than *failure*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 10.9,
+"id": "q0391"
+},
+{
+"text": "The best revenge / is not to be *like* your enemy.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 15.9,
+"id": "q0392"
+},
+{
+"text": "Stay / *true*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 25.4,
+"id": "q0393"
+},
+{
+"text": "The pessimist sees difficulty in every opportunity. / The optimist sees opportunity / in every *difficulty*.",
+"by": "attributed to Winston Churchill",
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 33.6,
+"id": "q0394"
+},
+{
+"text": "Work / until your idols / become your *rivals*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 36.1,
+"id": "q0395"
+},
+{
+"text": "Dreams / don't work / unless *you* do.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t14.wav",
+"mstart": 31.1,
+"id": "q0396"
+},
+{
+"text": "Believe / *anyway*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 16.1,
+"id": "q0397"
+},
+{
+"text": "Don't let yesterday / take up / too much of *today*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 37.2,
+"id": "q0398"
+},
+{
+"text": "Act / as if.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 8.0,
+"id": "q0399"
+},
+{
+"text": "You either *grow* / or you *go*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 38.8,
+"id": "q0400"
+},
+{
+"text": "Missing someone / is not a reason / to go *back*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 19.6,
+"id": "q0401"
+},
+{
+"text": "Don't fear failure. / Fear being in the same place / next *year*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 16.9,
+"id": "q0402"
+},
+{
+"text": "After rain / comes the *rainbow*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 9.7,
+"id": "q0403"
+},
+{
+"text": "Stay up. / *Level* up.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 30.2,
+"id": "q0404"
+},
+{
+"text": "Cut them off. / Not out of hate, / but out of *respect* for yourself.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 14.8,
+"id": "q0405"
+},
+{
+"text": "Your energy / is *currency*. / Spend it wisely.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 32.7,
+"id": "q0406"
+},
+{
+"text": "Wisdom / is *quiet*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 11.0,
+"id": "q0407"
+},
+{
+"text": "Hang on to your youthful *enthusiasms*.",
+"by": "Seneca",
+"g": false,
+"style": "remember",
+"music": "t07.wav",
+"mstart": 38.2,
+"id": "q0408"
+},
+{
+"text": "If it costs you your peace, / it's too *expensive*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 8.9,
+"id": "q0409"
+},
+{
+"text": "Get / *lost*. / Find yourself.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 19.0,
+"id": "q0410"
+},
+{
+"text": "Protect your peace / like it pays your *rent*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 23.4,
+"id": "q0411"
+},
+{
+"text": "Unlearn / to *grow*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t07.wav",
+"mstart": 38.5,
+"id": "q0412"
+},
+{
+"text": "Speak / with *intention*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 4.3,
+"id": "q0413"
+},
+{
+"text": "The impediment to action / *advances* action. / What stands in the way / becomes the way.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 3.0,
+"id": "q0414"
+},
+{
+"text": "Stay / *ready*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t01.wav",
+"mstart": 9.0,
+"id": "q0415"
+},
+{
+"text": "They will understand / when it's *done*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 5.3,
+"id": "q0416"
+},
+{
+"text": "Make *space*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 12.6,
+"id": "q0417"
+},
+{
+"text": "One day / or *day one*. / You decide.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t01.wav",
+"mstart": 10.7,
+"id": "q0418"
+},
+{
+"text": "Live as if you were to die tomorrow. / Learn as if you were to live *forever*.",
+"by": "attributed to Gandhi",
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 3.3,
+"id": "q0419"
+},
+{
+"text": "Remember / *who* was there / at the start.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 14.4,
+"id": "q0420"
+},
+{
+"text": "The *storm* / is part of the journey.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 5.6,
+"id": "q0421"
+},
+{
+"text": "Nothing in excess.",
+"by": "Temple of Apollo at Delphi",
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 30.6,
+"id": "q0422"
+},
+{
+"text": "We are what we repeatedly do. / Excellence, then, / is not an act, / but a *habit*.",
+"by": "Will Durant, on Aristotle",
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 11.2,
+"id": "q0423"
+},
+{
+"text": "Pain and suffering / are always inevitable / for a large intelligence / and a deep *heart*.",
+"by": "Fyodor Dostoevsky",
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 30.3,
+"id": "q0424"
+},
+{
+"text": "Simplify / *everything*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 27.2,
+"id": "q0425"
+},
+{
+"text": "Distance / reveals / who *cares*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 36.9,
+"id": "q0426"
+},
+{
+"text": "Silence / is a *source* of great strength.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 32.8,
+"id": "q0427"
+},
+{
+"text": "Perspective / is *everything*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 37.7,
+"id": "q0428"
+},
+{
+"text": "Trust / *timing*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 15.5,
+"id": "q0429"
+},
+{
+"text": "Healing is not linear. / Neither is *growth*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t09.wav",
+"mstart": 17.5,
+"id": "q0430"
+},
+{
+"text": "Be content with what you have. / Rejoice in the way things are.",
+"by": "Lao Tzu",
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 19.6,
+"id": "q0431"
+},
+{
+"text": "Only the educated / are *free*.",
+"by": "Epictetus",
+"g": false,
+"style": "noir",
+"music": "t06.wav",
+"mstart": 22.9,
+"id": "q0432"
+},
+{
+"text": "Eyes / on your *own* plate.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 15.7,
+"id": "q0433"
+},
+{
+"text": "Don't settle / for *half* a heart.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 28.4,
+"id": "q0434"
+},
+{
+"text": "The two most important days in your life / are the day you are born / and the day you find out *why*.",
+"by": "attributed to Mark Twain",
+"g": false,
+"style": "noir",
+"music": "t06.wav",
+"mstart": 36.7,
+"id": "q0435"
+},
+{
+"text": "Strong body. / Strong *mind*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 27.6,
+"id": "q0436"
+},
+{
+"text": "Prove / them *wrong*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 22.4,
+"id": "q0437"
+},
+{
+"text": "Comparison / will *kill* / your joy.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t15.wav",
+"mstart": 16.5,
+"id": "q0438"
+},
+{
+"text": "It's not too late / to become / who you might have *been*.",
+"by": "attributed to George Eliot",
+"g": false,
+"style": "remember",
+"music": "t16.wav",
+"mstart": 6.2,
+"id": "q0439"
+},
+{
+"text": "Pain / is the *tuition* / for wisdom.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t06.wav",
+"mstart": 8.1,
+"id": "q0440"
+},
+{
+"text": "Snakes / don't hiss. / They *smile*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 21.5,
+"id": "q0441"
+},
+{
+"text": "Your body / hears / everything your *mind* says.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t12.wav",
+"mstart": 32.7,
+"id": "q0442"
+},
+{
+"text": "The world sleeps. / *Dreamers* don't.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 9.7,
+"id": "q0443"
+},
+{
+"text": "Kindness / is *never* wasted.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 11.7,
+"id": "q0444"
+},
+{
+"text": "Mountains / are *patient*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 14.3,
+"id": "q0445"
+},
+{
+"text": "Elevate.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 17.1,
+"id": "q0446"
+},
+{
+"text": "You were doing / the best / you *could* / with what you knew.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t12.wav",
+"mstart": 17.3,
+"id": "q0447"
+},
+{
+"text": "Know your *worth*. / Then add tax.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t15.wav",
+"mstart": 37.9,
+"id": "q0448"
+},
+{
+"text": "Seasons / *change*. / So will you.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 18.6,
+"id": "q0449"
+},
+{
+"text": "Silence / the noise. / *Hear* yourself.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 27.8,
+"id": "q0450"
+},
+{
+"text": "Be like water. / *Flow*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 7.9,
+"id": "q0451"
+},
+{
+"text": "Appreciate / who *stayed*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 9.7,
+"id": "q0452"
+},
+{
+"text": "The world / is *better* / with you in it.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 12.0,
+"id": "q0453"
+},
+{
+"text": "The more you know, / the less / you *need* to say.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t12.wav",
+"mstart": 14.3,
+"id": "q0454"
+},
+{
+"text": "Real / over *perfect*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t13.wav",
+"mstart": 29.2,
+"id": "q0455"
+},
+{
+"text": "Failure / is *data*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 16.7,
+"id": "q0456"
+},
+{
+"text": "Peace / is the new *rich*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t14.wav",
+"mstart": 10.9,
+"id": "q0457"
+},
+{
+"text": "Lower your *expectations*. / Raise your *standards*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t02.wav",
+"mstart": 30.0,
+"id": "q0458"
+},
+{
+"text": "Delete. / Block. / *Heal*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t09.wav",
+"mstart": 39.8,
+"id": "q0459"
+},
+{
+"text": "He that is good for making excuses / is seldom good for *anything* else.",
+"by": "Benjamin Franklin",
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 14.8,
+"id": "q0460"
+},
+{
+"text": "Bad days / build *better* ones.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t02.wav",
+"mstart": 27.8,
+"id": "q0461"
+},
+{
+"text": "If you want to improve, / be content / to be thought *foolish*.",
+"by": "Epictetus",
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 14.9,
+"id": "q0462"
+},
+{
+"text": "Hope / is a waking *dream*.",
+"by": "attributed to Aristotle",
+"g": false,
+"style": "typewriter",
+"music": "t08.wav",
+"mstart": 15.4,
+"id": "q0463"
+},
+{
+"text": "Feelings / are visitors. / Let them come / and *go*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t16.wav",
+"mstart": 11.9,
+"id": "q0464"
+},
+{
+"text": "Be kind, / for everyone you meet / is fighting a hard *battle*.",
+"by": "attributed to Plato",
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 18.6,
+"id": "q0465"
+},
+{
+"text": "Opinions / are not *facts*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 22.3,
+"id": "q0466"
+},
+{
+"text": "The world / needs / what only *you* can make.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 18.7,
+"id": "q0467"
+},
+{
+"text": "Humility / is *strength*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 39.5,
+"id": "q0468"
+},
+{
+"text": "You are / made of *stardust*. / Act like it.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t04.wav",
+"mstart": 24.0,
+"id": "q0469"
+},
+{
+"text": "Don't save / the good dishes / for *someday*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t16.wav",
+"mstart": 29.9,
+"id": "q0470"
+},
+{
+"text": "They will forget what you said. / They will never forget / how you made them *feel*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 39.1,
+"id": "q0471"
+},
+{
+"text": "A reader / lives a thousand *lives*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 8.1,
+"id": "q0472"
+},
+{
+"text": "Authentic / over *aesthetic*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 16.5,
+"id": "q0473"
+},
+{
+"text": "Hold on. / Pain *ends*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 35.7,
+"id": "q0474"
+},
+{
+"text": "Sleep / *on it*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 36.5,
+"id": "q0475"
+},
+{
+"text": "Be *patient*. / It's coming.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 24.3,
+"id": "q0476"
+},
+{
+"text": "Tell them / you *love* them / today.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t05.wav",
+"mstart": 7.5,
+"id": "q0477"
+},
+{
+"text": "Human / after all.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 35.7,
+"id": "q0478"
+},
+{
+"text": "I have not failed. / I've just found 10,000 ways / that won't *work*.",
+"by": "Thomas Edison",
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 13.8,
+"id": "q0479"
+},
+{
+"text": "Talk less. / *Observe* more.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t11.wav",
+"mstart": 16.8,
+"id": "q0480"
+},
+{
+"text": "Deep work / is the *rarest* flex.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 13.9,
+"id": "q0481"
+},
+{
+"text": "You owe yourself / the love you give *others*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 5.5,
+"id": "q0482"
+},
+{
+"text": "Plant trees / whose shade / you'll *never* sit in.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t05.wav",
+"mstart": 11.3,
+"id": "q0483"
+},
+{
+"text": "All of humanity's problems / stem from man's inability / to sit quietly in a room *alone*.",
+"by": "Blaise Pascal",
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 39.0,
+"id": "q0484"
+},
+{
+"text": "Your problems / are *real*. / So is your strength.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t16.wav",
+"mstart": 17.5,
+"id": "q0485"
+},
+{
+"text": "Try. / Fail. / Learn. / *Repeat*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 27.7,
+"id": "q0486"
+},
+{
+"text": "Rest if you must, / but never *quit*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 23.5,
+"id": "q0487"
+},
+{
+"text": "Soft / *power*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 39.6,
+"id": "q0488"
+},
+{
+"text": "It's not what happens to you, / but how you *react* to it / that matters.",
+"by": "Epictetus",
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 2.4,
+"id": "q0489"
+},
+{
+"text": "Invest in yourself. / It pays the best *interest*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t13.wav",
+"mstart": 6.9,
+"id": "q0490"
+},
+{
+"text": "Keep *running*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t02.wav",
+"mstart": 21.0,
+"id": "q0491"
+},
+{
+"text": "Be yourself; / everyone else / is already *taken*.",
+"by": "attributed to Oscar Wilde",
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 35.8,
+"id": "q0492"
+},
+{
+"text": "Everything / you need / is *within* you.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 35.9,
+"id": "q0493"
+},
+{
+"text": "The struggle / is the *lesson*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 26.8,
+"id": "q0494"
+},
+{
+"text": "What you allow / will *continue*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t01.wav",
+"mstart": 26.4,
+"id": "q0495"
+},
+{
+"text": "It's never / too *late*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t14.wav",
+"mstart": 25.3,
+"id": "q0496"
+},
+{
+"text": "You can love someone / and still choose / to *leave*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 36.1,
+"id": "q0497"
+},
+{
+"text": "Chess, / not *checkers*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 32.6,
+"id": "q0498"
+},
+{
+"text": "Character / is *destiny*.",
+"by": "Heraclitus",
+"g": false,
+"style": "oneword",
+"music": "t07.wav",
+"mstart": 31.5,
+"id": "q0499"
+},
+{
+"text": "Trust / your *gut*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 31.3,
+"id": "q0500"
+},
+{
+"text": "The best time to plant a tree / was 20 years ago. / The second best time / is *now*.",
+"by": "Chinese proverb",
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 29.6,
+"id": "q0501"
+},
+{
+"text": "Lonely / is not the same / as *alone*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t02.wav",
+"mstart": 36.1,
+"id": "q0502"
+},
+{
+"text": "They don't know / what you had to *survive*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 10.8,
+"id": "q0503"
+},
+{
+"text": "Eye contact / is *respect*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 20.9,
+"id": "q0504"
+},
+{
+"text": "Choose people / who choose *you*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 10.1,
+"id": "q0505"
+},
+{
+"text": "Watch the ones / who never *clap*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t15.wav",
+"mstart": 20.6,
+"id": "q0506"
+},
+{
+"text": "Character / is what you do / when nobody is *watching*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t11.wav",
+"mstart": 11.7,
+"id": "q0507"
+},
+{
+"text": "Validation / is an *inside* job.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 37.9,
+"id": "q0508"
+},
+{
+"text": "Burn the ships. / There is no *plan B*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t02.wav",
+"mstart": 18.3,
+"id": "q0509"
+},
+{
+"text": "Write it on your heart / that every day / is the *best* day in the year.",
+"by": "Ralph Waldo Emerson",
+"g": false,
+"style": "moon",
+"music": "t15.wav",
+"mstart": 9.0,
+"id": "q0510"
+},
+{
+"text": "And those who were seen dancing / were thought to be insane / by those who could not hear the *music*.",
+"by": "attributed to Nietzsche",
+"g": false,
+"style": "paper",
+"music": "t02.wav",
+"mstart": 22.7,
+"id": "q0511"
+},
+{
+"text": "Skills / pay the *bills*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 35.7,
+"id": "q0512"
+},
+{
+"text": "Some days / surviving / *is* the win.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t08.wav",
+"mstart": 25.7,
+"id": "q0513"
+},
+{
+"text": "I think, / therefore I *am*.",
+"by": "René Descartes",
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 23.9,
+"id": "q0514"
+},
+{
+"text": "I was never weak. / I was just *patient*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 19.6,
+"id": "q0515"
+},
+{
+"text": "Nothing is permanent / except *change*.",
+"by": "Heraclitus",
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 23.8,
+"id": "q0516"
+},
+{
+"text": "Value / creates *wealth*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 22.5,
+"id": "q0517"
+},
+{
+"text": "Memories / are the real *treasure*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 4.6,
+"id": "q0518"
+},
+{
+"text": "The safest thing / is to take / the *risk*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 15.2,
+"id": "q0519"
+},
+{
+"text": "A true friend / sees the pain / in your *smile*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 7.9,
+"id": "q0520"
+},
+{
+"text": "Real ones / don't *switch*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 15.2,
+"id": "q0521"
+},
+{
+"text": "A rose / doesn't need / to *argue* / with the weeds.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 15.6,
+"id": "q0522"
+},
+{
+"text": "Comparison / is the thief / of *joy*.",
+"by": "attributed to Theodore Roosevelt",
+"g": false,
+"style": "paper",
+"music": "t03.wav",
+"mstart": 11.7,
+"id": "q0523"
+},
+{
+"text": "Empty / your *cup*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 32.4,
+"id": "q0524"
+},
+{
+"text": "The person you're becoming / will cost you / the people you *were*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 13.2,
+"id": "q0525"
+},
+{
+"text": "Hurt people / *hurt* people.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 7.1,
+"id": "q0526"
+},
+{
+"text": "Make your bed. / Then make your *life*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t03.wav",
+"mstart": 2.2,
+"id": "q0527"
+},
+{
+"text": "Keep / your plans / *private*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 6.6,
+"id": "q0528"
+},
+{
+"text": "Family / isn't always *blood*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 17.7,
+"id": "q0529"
+},
+{
+"text": "Kindness / with *boundaries*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 18.6,
+"id": "q0530"
+},
+{
+"text": "This moment / is *all* you have.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 6.4,
+"id": "q0531"
+},
+{
+"text": "Be like the moon: / even when you're not *full*, / you still shine.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t01.wav",
+"mstart": 2.4,
+"id": "q0532"
+},
+{
+"text": "Plan / your *week*. / Own your week.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t16.wav",
+"mstart": 36.8,
+"id": "q0533"
+},
+{
+"text": "Diamonds / are made / under *pressure*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t08.wav",
+"mstart": 26.0,
+"id": "q0534"
+},
+{
+"text": "Never make / *permanent* decisions / on temporary feelings.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 4.4,
+"id": "q0535"
+},
+{
+"text": "Underpromise. / *Overdeliver*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t12.wav",
+"mstart": 23.1,
+"id": "q0536"
+},
+{
+"text": "Decide / who you *are*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 37.5,
+"id": "q0537"
+},
+{
+"text": "Your habits / are writing / your *future*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t13.wav",
+"mstart": 27.3,
+"id": "q0538"
+},
+{
+"text": "Energy and persistence / *conquer* all things.",
+"by": "Benjamin Franklin",
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 9.3,
+"id": "q0539"
+},
+{
+"text": "Either write something worth reading / or do something worth *writing*.",
+"by": "Benjamin Franklin",
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 3.4,
+"id": "q0540"
+},
+{
+"text": "I am the master of my fate, / I am the captain / of my *soul*.",
+"by": "William Ernest Henley",
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 33.8,
+"id": "q0541"
+},
+{
+"text": "Genius is one percent inspiration / and ninety-nine percent *perspiration*.",
+"by": "Thomas Edison",
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 39.9,
+"id": "q0542"
+},
+{
+"text": "Keep / *planting*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 8.7,
+"id": "q0543"
+},
+{
+"text": "Forgive / *yourself*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 24.4,
+"id": "q0544"
+},
+{
+"text": "The universe / is *listening*. / Speak kindly to yourself.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t01.wav",
+"mstart": 6.4,
+"id": "q0545"
+},
+{
+"text": "Fake friends / are like shadows: / always near you at your *brightest* moments.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 9.2,
+"id": "q0546"
+},
+{
+"text": "Empty cans / make the most *noise*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 35.3,
+"id": "q0547"
+},
+{
+"text": "A clear space / is a clear *mind*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 4.0,
+"id": "q0548"
+},
+{
+"text": "Count / your *blessings*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 10.4,
+"id": "q0549"
+},
+{
+"text": "You miss / every shot / you don't *take*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 12.8,
+"id": "q0550"
+},
+{
+"text": "Quiet / *confidence*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 30.3,
+"id": "q0551"
+},
+{
+"text": "Fool me once.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 12.4,
+"id": "q0552"
+},
+{
+"text": "What you seek / is *on its way*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t11.wav",
+"mstart": 9.0,
+"id": "q0553"
+},
+{
+"text": "Your routine / is your *future*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 2.0,
+"id": "q0554"
+},
+{
+"text": "Tough times / never last. / Tough people *do*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 2.4,
+"id": "q0555"
+},
+{
+"text": "If you want to be happy, / *be*.",
+"by": "Leo Tolstoy",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 30.8,
+"id": "q0556"
+},
+{
+"text": "What we achieve inwardly / will change / outer *reality*.",
+"by": "Plutarch",
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 17.3,
+"id": "q0557"
+},
+{
+"text": "Your loyalty / is *wasted* / on the wrong people.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 16.5,
+"id": "q0558"
+},
+{
+"text": "Average / is a *choice*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 39.6,
+"id": "q0559"
+},
+{
+"text": "Original / beats *perfect*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t05.wav",
+"mstart": 3.9,
+"id": "q0560"
+},
+{
+"text": "Overthinking / kills more dreams / than *failure* ever did.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t11.wav",
+"mstart": 33.6,
+"id": "q0561"
+},
+{
+"text": "Your pain / is the breaking of the shell / that encloses your *understanding*.",
+"by": "Kahlil Gibran",
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 39.5,
+"id": "q0562"
+},
+{
+"text": "Work is love / made *visible*.",
+"by": "Kahlil Gibran",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 31.3,
+"id": "q0563"
+},
+{
+"text": "You're not behind. / You're on *your* timeline.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 4.6,
+"id": "q0564"
+},
+{
+"text": "Nobody cares / about your story / until you *win*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 38.3,
+"id": "q0565"
+},
+{
+"text": "Class / is *timeless*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t02.wav",
+"mstart": 13.5,
+"id": "q0566"
+},
+{
+"text": "Time-block / your *dreams*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 18.5,
+"id": "q0567"
+},
+{
+"text": "Some people are only nice / when it *benefits* them.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 21.5,
+"id": "q0568"
+},
+{
+"text": "Change / the *lens*. / Change the life.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 16.0,
+"id": "q0569"
+},
+{
+"text": "The cave you fear / holds the *treasure* you seek.",
+"by": "Joseph Campbell",
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 15.3,
+"id": "q0570"
+},
+{
+"text": "Pressure / makes *diamonds*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 20.9,
+"id": "q0571"
+},
+{
+"text": "Be *here*. / Now.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 8.2,
+"id": "q0572"
+},
+{
+"text": "Leave them / on *read*. / Leave them / in the *past*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 13.8,
+"id": "q0573"
+},
+{
+"text": "If they wanted to, / they *would*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t01.wav",
+"mstart": 27.2,
+"id": "q0574"
+},
+{
+"text": "Be the *light* / in someone's dark.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 7.6,
+"id": "q0575"
+},
+{
+"text": "Be obsessed / or be *average*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 2.6,
+"id": "q0576"
+},
+{
+"text": "When the student is ready, / the teacher *appears*.",
+"by": "Buddhist proverb",
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 11.9,
+"id": "q0577"
+},
+{
+"text": "No man was ever wise / by *chance*.",
+"by": "Seneca",
+"g": false,
+"style": "typewriter",
+"music": "t10.wav",
+"mstart": 31.8,
+"id": "q0578"
+},
+{
+"text": "Read. / Think. / *Do*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 28.1,
+"id": "q0579"
+},
+{
+"text": "Perfection / is a *trap*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 39.6,
+"id": "q0580"
+},
+{
+"text": "In the middle of difficulty / lies *opportunity*.",
+"by": "attributed to Albert Einstein",
+"g": false,
+"style": "typewriter",
+"music": "t04.wav",
+"mstart": 19.4,
+"id": "q0581"
+},
+{
+"text": "Everything / happens / *in time*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t01.wav",
+"mstart": 11.5,
+"id": "q0582"
+},
+{
+"text": "Find beauty / in the *ordinary*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 16.4,
+"id": "q0583"
+},
+{
+"text": "Little / by *little*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 32.2,
+"id": "q0584"
+},
+{
+"text": "Dwell on the beauty of life. / Watch the *stars*, / and see yourself running with them.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 3.9,
+"id": "q0585"
+},
+{
+"text": "Rich / is a mindset / before / it's a *bank* account.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 20.1,
+"id": "q0586"
+},
+{
+"text": "The mind is not a vessel to be filled, / but a fire / to be *kindled*.",
+"by": "Plutarch",
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 26.4,
+"id": "q0587"
+},
+{
+"text": "The past / is a place of *reference*, / not a place of residence.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 5.0,
+"id": "q0588"
+},
+{
+"text": "The mind / is everything. / What you think / you *become*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 19.0,
+"id": "q0589"
+},
+{
+"text": "He who conquers himself / is the *mightiest* warrior.",
+"by": "Lao Tzu",
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 13.1,
+"id": "q0590"
+},
+{
+"text": "Run / your own *race*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t05.wav",
+"mstart": 28.0,
+"id": "q0591"
+},
+{
+"text": "Above all, / don't lie to *yourself*.",
+"by": "Fyodor Dostoevsky",
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 31.1,
+"id": "q0592"
+},
+{
+"text": "What they think of you / is *none* of your business.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t09.wav",
+"mstart": 13.6,
+"id": "q0593"
+},
+{
+"text": "Be the energy / you want to *attract*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t03.wav",
+"mstart": 38.1,
+"id": "q0594"
+},
+{
+"text": "Sunrise / is a *daily* second chance.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 23.2,
+"id": "q0595"
+},
+{
+"text": "Gold / is tested / by *fire*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t14.wav",
+"mstart": 23.8,
+"id": "q0596"
+},
+{
+"text": "Slow progress / is still *progress*.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t16.wav",
+"mstart": 24.0,
+"id": "q0597"
+},
+{
+"text": "Closure / is something / you give *yourself*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t08.wav",
+"mstart": 3.7,
+"id": "q0598"
+},
+{
+"text": "Give me six hours to chop down a tree / and I will spend the first four / sharpening the *axe*.",
+"by": "attributed to Abraham Lincoln",
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 30.4,
+"id": "q0599"
+},
+{
+"text": "Don't count the days. / Make the days *count*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 5.8,
+"id": "q0600"
+},
+{
+"text": "Ask / *better* questions.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 8.3,
+"id": "q0601"
+},
+{
+"text": "Prove / *yourself* right.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 12.9,
+"id": "q0602"
+},
+{
+"text": "Quality means doing it right / when no one is *looking*.",
+"by": "attributed to Henry Ford",
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 27.8,
+"id": "q0603"
+},
+{
+"text": "Stillness / is *power*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 21.0,
+"id": "q0604"
+},
+{
+"text": "Sleep / on your dreams. / Wake up / and *chase* them.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 3.5,
+"id": "q0605"
+},
+{
+"text": "Hard times / create *strong* minds.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 6.1,
+"id": "q0606"
+},
+{
+"text": "You were the *home* / they kept leaving.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 13.6,
+"id": "q0607"
+},
+{
+"text": "Love all, / trust a few, / do *wrong* to none.",
+"by": "William Shakespeare",
+"g": false,
+"style": "typewriter",
+"music": "t09.wav",
+"mstart": 21.6,
+"id": "q0608"
+},
+{
+"text": "It's okay / to be a work / in *progress*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 7.6,
+"id": "q0609"
+},
+{
+"text": "Weekends / are for *building* too.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 9.0,
+"id": "q0610"
+},
+{
+"text": "Even the darkest night / will *end*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 2.8,
+"id": "q0611"
+},
+{
+"text": "Nice / but not *naive*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t08.wav",
+"mstart": 10.8,
+"id": "q0612"
+},
+{
+"text": "Wanting it / is not *enough*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t10.wav",
+"mstart": 27.1,
+"id": "q0613"
+},
+{
+"text": "Doubt / is the beginning / of *wisdom*.",
+"by": "René Descartes",
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 11.3,
+"id": "q0614"
+},
+{
+"text": "Whoever fights monsters / should see to it / that he does not become a *monster*.",
+"by": "Friedrich Nietzsche",
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 36.2,
+"id": "q0615"
+},
+{
+"text": "Choose your hard. / *Discipline* or regret.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 3.1,
+"id": "q0616"
+},
+{
+"text": "Habits / *shape* destiny.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t01.wav",
+"mstart": 17.7,
+"id": "q0617"
+},
+{
+"text": "Some battles / are won / by *walking* away.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 11.9,
+"id": "q0618"
+},
+{
+"text": "You're not tired. / You're *uninspired*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 2.0,
+"id": "q0619"
+},
+{
+"text": "He who is not contented with what he has, / would not be contented / with what he would *like* to have.",
+"by": "Socrates",
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 29.0,
+"id": "q0620"
+},
+{
+"text": "Breathe. / It's just / a bad *day*. / Not a bad life.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t02.wav",
+"mstart": 21.6,
+"id": "q0621"
+},
+{
+"text": "Some people / can't handle / a woman who *knows* her worth.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t08.wav",
+"mstart": 13.2,
+"id": "q0622"
+},
+{
+"text": "Generosity / *returns*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 11.9,
+"id": "q0623"
+},
+{
+"text": "Make *art*. / Not excuses.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 8.5,
+"id": "q0624"
+},
+{
+"text": "You teach people / how to *treat* you.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t13.wav",
+"mstart": 2.6,
+"id": "q0625"
+},
+{
+"text": "Consistency / is *king*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t16.wav",
+"mstart": 3.1,
+"id": "q0626"
+},
+{
+"text": "Feel it. / *Name* it. / Tame it.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 20.0,
+"id": "q0627"
+},
+{
+"text": "Be / *real*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 36.2,
+"id": "q0628"
+},
+{
+"text": "You must have chaos within you / to give birth / to a dancing *star*.",
+"by": "Friedrich Nietzsche",
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 38.7,
+"id": "q0629"
+},
+{
+"text": "Keep *faith*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 13.9,
+"id": "q0630"
+},
+{
+"text": "You are / what you *repeat*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 28.2,
+"id": "q0631"
+},
+{
+"text": "When I let go of what I am, / I become / what I *might* be.",
+"by": "Lao Tzu",
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 7.8,
+"id": "q0632"
+},
+{
+"text": "You didn't come / this far / to only come *this* far.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t13.wav",
+"mstart": 23.6,
+"id": "q0633"
+},
+{
+"text": "Chase *purpose*, / not people.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 30.6,
+"id": "q0634"
+},
+{
+"text": "The best way out / is always *through*.",
+"by": "Robert Frost",
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 37.7,
+"id": "q0635"
+},
+{
+"text": "The universe / keeps *receipts*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 24.2,
+"id": "q0636"
+},
+{
+"text": "The supreme art of war / is to subdue the enemy / without *fighting*.",
+"by": "Sun Tzu",
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 11.3,
+"id": "q0637"
+},
+{
+"text": "Age / is just / a *loading* bar.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 31.3,
+"id": "q0638"
+},
+{
+"text": "Respond. / Don't *react*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t16.wav",
+"mstart": 15.8,
+"id": "q0639"
+},
+{
+"text": "Soft heart. / *Strong* back.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 31.8,
+"id": "q0640"
+},
+{
+"text": "Patience is bitter, / but its fruit is *sweet*.",
+"by": "attributed to Aristotle",
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 33.8,
+"id": "q0641"
+},
+{
+"text": "Be the *calm* / in your own storm.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 36.1,
+"id": "q0642"
+},
+{
+"text": "Before you embark on a journey of revenge, / dig *two* graves.",
+"by": "Confucius",
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 33.3,
+"id": "q0643"
+},
+{
+"text": "Life is short. / Make it *sweet*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 38.4,
+"id": "q0644"
+},
+{
+"text": "The harvest / is *coming*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 19.2,
+"id": "q0645"
+},
+{
+"text": "If you want peace, / stop *fighting* with your thoughts.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t06.wav",
+"mstart": 21.9,
+"id": "q0646"
+},
+{
+"text": "Wake up. / Show up. / *Never* give up.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 28.0,
+"id": "q0647"
+},
+{
+"text": "Declutter / your *life*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 9.6,
+"id": "q0648"
+},
+{
+"text": "Nature does not hurry, / yet everything is *accomplished*.",
+"by": "Lao Tzu",
+"g": false,
+"style": "noir",
+"music": "t09.wav",
+"mstart": 16.8,
+"id": "q0649"
+},
+{
+"text": "Show up. / *Every* day.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 7.3,
+"id": "q0650"
+},
+{
+"text": "The heart has its reasons / which reason knows *nothing* of.",
+"by": "Blaise Pascal",
+"g": false,
+"style": "typewriter",
+"music": "t09.wav",
+"mstart": 19.6,
+"id": "q0651"
+},
+{
+"text": "It is the mark of an educated mind / to be able to entertain a thought / without *accepting* it.",
+"by": "Aristotle",
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 32.3,
+"id": "q0652"
+},
+{
+"text": "Power / tests / *character*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 19.5,
+"id": "q0653"
+},
+{
+"text": "Your peace / is not / their *playground*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t15.wav",
+"mstart": 36.3,
+"id": "q0654"
+},
+{
+"text": "Organize / your *chaos*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 14.4,
+"id": "q0655"
+},
+{
+"text": "Monday / is not the enemy. / *Excuses* are.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 31.1,
+"id": "q0656"
+},
+{
+"text": "Copies / never *last*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t02.wav",
+"mstart": 9.4,
+"id": "q0657"
+},
+{
+"text": "Legends / are made / at *midnight*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 13.9,
+"id": "q0658"
+},
+{
+"text": "Discipline / is choosing / what you want *most* / over what you want *now*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t13.wav",
+"mstart": 9.9,
+"id": "q0659"
+},
+{
+"text": "Without music, / life would be a *mistake*.",
+"by": "Friedrich Nietzsche",
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 24.1,
+"id": "q0660"
+},
+{
+"text": "This too / shall *pass*.",
+"by": "Persian adage",
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 25.0,
+"id": "q0661"
+},
+{
+"text": "Identity / is a *choice*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t06.wav",
+"mstart": 19.8,
+"id": "q0662"
+},
+{
+"text": "Nobody / can be *you*. / That's your power.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 11.6,
+"id": "q0663"
+},
+{
+"text": "Train / in the dark. / *Shine* in the light.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 33.9,
+"id": "q0664"
+},
+{
+"text": "Not lost. / Just *exploring*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t07.wav",
+"mstart": 22.1,
+"id": "q0665"
+},
+{
+"text": "The first and greatest victory / is to conquer *yourself*.",
+"by": "Plato",
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 14.1,
+"id": "q0666"
+},
+{
+"text": "Smart people / *ask* questions.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 6.3,
+"id": "q0667"
+},
+{
+"text": "Peace / over *drama*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t08.wav",
+"mstart": 16.5,
+"id": "q0668"
+},
+{
+"text": "You can't think / your way / out of a feeling. / *Feel* it.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 29.5,
+"id": "q0669"
+},
+{
+"text": "Results / are *slow*. / Then *sudden*.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t03.wav",
+"mstart": 4.9,
+"id": "q0670"
+},
+{
+"text": "The deeper that sorrow carves into your being, / the more *joy* you can contain.",
+"by": "Kahlil Gibran",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 37.2,
+"id": "q0671"
+},
+{
+"text": "Normalize / walking away / from what doesn't *serve* you.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t08.wav",
+"mstart": 11.8,
+"id": "q0672"
+},
+{
+"text": "You can't lose / if you *never* quit.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t01.wav",
+"mstart": 27.5,
+"id": "q0673"
+},
+{
+"text": "Elegance / is *refusal*.",
+"by": "Coco Chanel",
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 13.9,
+"id": "q0674"
+},
+{
+"text": "I'm not *arrogant*. / I just know who I am.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 4.9,
+"id": "q0675"
+},
+{
+"text": "The quietest people / carry / the *heaviest* stories.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 18.2,
+"id": "q0676"
+},
+{
+"text": "Step / by *step*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 34.6,
+"id": "q0677"
+},
+{
+"text": "Cracks / let the *light* in.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 39.1,
+"id": "q0678"
+},
+{
+"text": "Stay. / The story / isn't *finished*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 28.4,
+"id": "q0679"
+},
+{
+"text": "Healing / looks like / not reacting / the *old* way.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t03.wav",
+"mstart": 6.3,
+"id": "q0680"
+},
+{
+"text": "Imagination / is more important / than *knowledge*.",
+"by": "Albert Einstein",
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 25.9,
+"id": "q0681"
+},
+{
+"text": "Whatever you are, / be a *good* one.",
+"by": "attributed to Abraham Lincoln",
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 6.0,
+"id": "q0682"
+},
+{
+"text": "Attention / is the new *currency*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t01.wav",
+"mstart": 11.1,
+"id": "q0683"
+},
+{
+"text": "Be curious, / not *judgmental*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t08.wav",
+"mstart": 3.7,
+"id": "q0684"
+},
+{
+"text": "Marathon, / not a *sprint*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 35.0,
+"id": "q0685"
+},
+{
+"text": "Thank you / for the *lesson*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 22.2,
+"id": "q0686"
+},
+{
+"text": "Nobody is coming. / *Save* yourself.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 11.1,
+"id": "q0687"
+},
+{
+"text": "It is not that we have a short time to live, / but that we *waste* a lot of it.",
+"by": "Seneca",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 15.8,
+"id": "q0688"
+},
+{
+"text": "Your heart / is not a *hotel*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t06.wav",
+"mstart": 32.0,
+"id": "q0689"
+},
+{
+"text": "Hungry dogs / run *faster*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 4.3,
+"id": "q0690"
+},
+{
+"text": "Roots / before *fruit*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 27.6,
+"id": "q0691"
+},
+{
+"text": "Grow / *together*. / Or grow apart.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 10.2,
+"id": "q0692"
+},
+{
+"text": "You are allowed / to outgrow *people*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 25.6,
+"id": "q0693"
+},
+{
+"text": "While they sleep, / you *build*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 24.6,
+"id": "q0694"
+},
+{
+"text": "You are the *author*. / Rewrite it.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 15.2,
+"id": "q0695"
+},
+{
+"text": "Don't look back. / You're not going *that way*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t16.wav",
+"mstart": 11.7,
+"id": "q0696"
+},
+{
+"text": "Miracles / need *movement*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 39.6,
+"id": "q0697"
+},
+{
+"text": "Anger / is a *poor* advisor.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 30.9,
+"id": "q0698"
+},
+{
+"text": "Midnight / thoughts / become morning *plans*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t01.wav",
+"mstart": 9.3,
+"id": "q0699"
+},
+{
+"text": "Do it scared. / Do it *anyway*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 6.8,
+"id": "q0700"
+},
+{
+"text": "Stop acting so small. / You are the universe / in ecstatic *motion*.",
+"by": "attributed to Rumi",
+"g": false,
+"style": "noir",
+"music": "t08.wav",
+"mstart": 35.9,
+"id": "q0701"
+},
+{
+"text": "If you never try, / you'll *never* know.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 11.5,
+"id": "q0702"
+},
+{
+"text": "Morning / always *comes*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 2.8,
+"id": "q0703"
+},
+{
+"text": "Be kind. / Not *nice*. / Kind.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t09.wav",
+"mstart": 39.4,
+"id": "q0704"
+},
+{
+"text": "Not everyone / who smiles at you / is *happy* for you.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 21.7,
+"id": "q0705"
+},
+{
+"text": "No man ever steps / in the same river *twice*.",
+"by": "Heraclitus",
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 23.6,
+"id": "q0706"
+},
+{
+"text": "Calm / is the new *loud*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 30.6,
+"id": "q0707"
+},
+{
+"text": "Be *wise* / with whom you share your heart.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t07.wav",
+"mstart": 8.6,
+"id": "q0708"
+},
+{
+"text": "Play / more.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t13.wav",
+"mstart": 25.7,
+"id": "q0709"
+},
+{
+"text": "Keep *going*. / Even when it's slow.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t11.wav",
+"mstart": 35.5,
+"id": "q0710"
+},
+{
+"text": "Silence / taught me / more than *noise*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 9.6,
+"id": "q0711"
+},
+{
+"text": "Life doesn't get easier. / You get *stronger*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t11.wav",
+"mstart": 28.1,
+"id": "q0712"
+},
+{
+"text": "The comeback / is always stronger / than the *setback*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 34.4,
+"id": "q0713"
+},
+{
+"text": "If it doesn't open, / it's not your *door*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t12.wav",
+"mstart": 17.4,
+"id": "q0714"
+},
+{
+"text": "Insomnia / is just / your dreams / *knocking*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t08.wav",
+"mstart": 34.1,
+"id": "q0715"
+},
+{
+"text": "Some people / come to *teach*. / Some come to *test*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 36.3,
+"id": "q0716"
+},
+{
+"text": "Morning / brings *clarity*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 28.4,
+"id": "q0717"
+},
+{
+"text": "Some things / are better left / *unsaid*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t06.wav",
+"mstart": 33.0,
+"id": "q0718"
+},
+{
+"text": "They doubted you. / Good. Let them *watch*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t04.wav",
+"mstart": 19.0,
+"id": "q0719"
+},
+{
+"text": "Pray / like it depends on God. / *Work* / like it depends on you.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 5.0,
+"id": "q0720"
+},
+{
+"text": "Wherever there is a human being, / there is an opportunity / for *kindness*.",
+"by": "Seneca",
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 35.4,
+"id": "q0721"
+},
+{
+"text": "Let it hurt. / Then let it *go*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t07.wav",
+"mstart": 22.3,
+"id": "q0722"
+},
+{
+"text": "I am not afraid of storms, / for I am learning / how to sail my *ship*.",
+"by": "Louisa May Alcott",
+"g": false,
+"style": "typewriter",
+"music": "t08.wav",
+"mstart": 22.7,
+"id": "q0723"
+},
+{
+"text": "It is not the critic who counts. / The credit belongs to the man / who is actually in the *arena*.",
+"by": "Theodore Roosevelt",
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 37.9,
+"id": "q0724"
+},
+{
+"text": "An investment in knowledge / pays the best *interest*.",
+"by": "Benjamin Franklin",
+"g": false,
+"style": "paper",
+"music": "t03.wav",
+"mstart": 31.7,
+"id": "q0725"
+},
+{
+"text": "Tears / are words / the heart / can't *say*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 35.7,
+"id": "q0726"
+},
+{
+"text": "Some people / want to see you *do* well, / but never *better* than them.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t09.wav",
+"mstart": 15.8,
+"id": "q0727"
+},
+{
+"text": "Be *proud* / of how far you've come.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 9.6,
+"id": "q0728"
+},
+{
+"text": "Our greatest glory / is not in never falling, / but in rising / every time we *fall*.",
+"by": "Confucius",
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 33.0,
+"id": "q0729"
+},
+{
+"text": "The sun / doesn't *apologize* / for shining.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t15.wav",
+"mstart": 3.6,
+"id": "q0730"
+},
+{
+"text": "Be *reliable*. / It's rarer than talent.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 7.8,
+"id": "q0731"
+},
+{
+"text": "Your reaction / is their *entertainment*. / Cancel the show.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 20.9,
+"id": "q0732"
+},
+{
+"text": "Almost / is not *quitting*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t13.wav",
+"mstart": 36.6,
+"id": "q0733"
+},
+{
+"text": "Your direction / is more important / than your *speed*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t01.wav",
+"mstart": 5.7,
+"id": "q0734"
+},
+{
+"text": "Don't give up / *before* the miracle.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 23.4,
+"id": "q0735"
+},
+{
+"text": "Don't lower your standards. / *Raise* your circle.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 21.1,
+"id": "q0736"
+},
+{
+"text": "Happiness / is an *inside* job.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 17.9,
+"id": "q0737"
+},
+{
+"text": "Some goodbyes / are a *gift*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 32.5,
+"id": "q0738"
+},
+{
+"text": "Cold showers. / *Hot* goals.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 39.9,
+"id": "q0739"
+},
+{
+"text": "Some chapters / have to *close* / without an ending.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 8.3,
+"id": "q0740"
+},
+{
+"text": "Be / the *storm*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 23.3,
+"id": "q0741"
+},
+{
+"text": "Your mind is lying / to *you*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 11.8,
+"id": "q0742"
+},
+{
+"text": "Nothing changes / if nothing *changes*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 22.0,
+"id": "q0743"
+},
+{
+"text": "Never stop / *believing*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 16.6,
+"id": "q0744"
+},
+{
+"text": "The roots of education are bitter, / but the fruit is *sweet*.",
+"by": "attributed to Aristotle",
+"g": false,
+"style": "remember",
+"music": "t15.wav",
+"mstart": 33.9,
+"id": "q0745"
+},
+{
+"text": "Make money / *quietly*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 19.8,
+"id": "q0746"
+},
+{
+"text": "1% / better / *every* day.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t04.wav",
+"mstart": 13.3,
+"id": "q0747"
+},
+{
+"text": "Calendar / over *chaos*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t09.wav",
+"mstart": 24.3,
+"id": "q0748"
+},
+{
+"text": "Your 20s / are for *building*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 16.6,
+"id": "q0749"
+},
+{
+"text": "Warm / but *wise*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t08.wav",
+"mstart": 16.6,
+"id": "q0750"
+},
+{
+"text": "You survived / 100% / of your *worst* days.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 36.0,
+"id": "q0751"
+},
+{
+"text": "You are / *loved*. / More than you know.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 34.7,
+"id": "q0752"
+},
+{
+"text": "Nobody sees / the battles / you fight *alone*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t11.wav",
+"mstart": 33.1,
+"id": "q0753"
+},
+{
+"text": "Curiosity / is a sign / of *intelligence*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 3.5,
+"id": "q0754"
+},
+{
+"text": "Bet / on *yourself*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 7.1,
+"id": "q0755"
+},
+{
+"text": "Silent / *strength*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 10.2,
+"id": "q0756"
+},
+{
+"text": "Ego says: I am better. / Wisdom says: I am *learning*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 20.9,
+"id": "q0757"
+},
+{
+"text": "Some are born great, / some achieve greatness, / and some have greatness / thrust upon *them*.",
+"by": "William Shakespeare",
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 5.1,
+"id": "q0758"
+},
+{
+"text": "Every wall / is a *door*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t10.wav",
+"mstart": 14.2,
+"id": "q0759"
+},
+{
+"text": "Don't wish for it. / *Work* for it.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 30.7,
+"id": "q0760"
+},
+{
+"text": "Coffee. / Music. / *Silence*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t11.wav",
+"mstart": 36.1,
+"id": "q0761"
+},
+{
+"text": "Success / doesn't change you. / It *reveals* you.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t16.wav",
+"mstart": 27.2,
+"id": "q0762"
+},
+{
+"text": "You matter. / *Really*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 26.2,
+"id": "q0763"
+},
+{
+"text": "In the midst of chaos, / there is also *opportunity*.",
+"by": "Sun Tzu",
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 22.0,
+"id": "q0764"
+},
+{
+"text": "Emotions / are *data*. / Not directions.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t06.wav",
+"mstart": 36.8,
+"id": "q0765"
+},
+{
+"text": "Clean / your room. / Clear / your *mind*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t02.wav",
+"mstart": 20.0,
+"id": "q0766"
+},
+{
+"text": "Effort / is the only thing / you fully *control*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 14.1,
+"id": "q0767"
+},
+{
+"text": "Courage is resistance to fear, / mastery of fear, / not *absence* of fear.",
+"by": "Mark Twain",
+"g": false,
+"style": "moon",
+"music": "t14.wav",
+"mstart": 22.1,
+"id": "q0768"
+},
+{
+"text": "Be the black sheep / if the herd / is going the *wrong* way.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 23.6,
+"id": "q0769"
+},
+{
+"text": "Grind now. / *Shine* later.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 7.1,
+"id": "q0770"
+},
+{
+"text": "The crowd / is often *wrong*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 9.0,
+"id": "q0771"
+},
+{
+"text": "Never dim / your light / for *anyone*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 8.5,
+"id": "q0772"
+},
+{
+"text": "Some nights / I'm my own / *best* friend.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 24.5,
+"id": "q0773"
+},
+{
+"text": "Do good. / *Quietly*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t13.wav",
+"mstart": 4.5,
+"id": "q0774"
+},
+{
+"text": "Clarity / comes from *action*, / not thought.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 11.7,
+"id": "q0775"
+},
+{
+"text": "Small circle. / *Big* vision.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 30.9,
+"id": "q0776"
+},
+{
+"text": "Stop explaining yourself / to people who already *decided*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t08.wav",
+"mstart": 26.3,
+"id": "q0777"
+},
+{
+"text": "Associate with people / who are likely to *improve* you.",
+"by": "Seneca",
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 26.1,
+"id": "q0778"
+},
+{
+"text": "Talk / is cheap. / *Results* are expensive.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t08.wav",
+"mstart": 31.8,
+"id": "q0779"
+},
+{
+"text": "Not my circus. / Not my *monkeys*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 4.3,
+"id": "q0780"
+},
+{
+"text": "Live / with *intention*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t03.wav",
+"mstart": 2.1,
+"id": "q0781"
+},
+{
+"text": "Stars / don't compete. / They just *shine*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 12.5,
+"id": "q0782"
+},
+{
+"text": "Envy / is ignorance. / *Imitation* is suicide.",
+"by": "Ralph Waldo Emerson",
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 17.9,
+"id": "q0783"
+},
+{
+"text": "There is nothing either good or bad, / but *thinking* makes it so.",
+"by": "William Shakespeare",
+"g": false,
+"style": "caps",
+"music": "t05.wav",
+"mstart": 26.2,
+"id": "q0784"
+},
+{
+"text": "If you want to go fast, go alone. / If you want to go far, / go *together*.",
+"by": "African proverb",
+"g": false,
+"style": "moon",
+"music": "t11.wav",
+"mstart": 13.7,
+"id": "q0785"
+},
+{
+"text": "Move / like your *life* depends on it.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t06.wav",
+"mstart": 34.6,
+"id": "q0786"
+},
+{
+"text": "Joy / is an act / of *resistance*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t07.wav",
+"mstart": 24.0,
+"id": "q0787"
+},
+{
+"text": "Expect nothing. / Appreciate *everything*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 39.3,
+"id": "q0788"
+},
+{
+"text": "We can easily forgive a child / who is afraid of the dark; / the real tragedy is when men / are afraid of the *light*.",
+"by": "attributed to Plato",
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 15.8,
+"id": "q0789"
+},
+{
+"text": "Reinvent / *yourself*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 33.5,
+"id": "q0790"
+},
+{
+"text": "The best things / in life / aren't *things*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 31.5,
+"id": "q0791"
+},
+{
+"text": "The night shift / built / my *future*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t11.wav",
+"mstart": 10.1,
+"id": "q0792"
+},
+{
+"text": "Be the plot *twist*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t02.wav",
+"mstart": 6.9,
+"id": "q0793"
+},
+{
+"text": "3 a.m. thoughts / are just your soul / asking for *change*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 23.5,
+"id": "q0794"
+},
+{
+"text": "Messy / *action* / beats perfect plans.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 35.1,
+"id": "q0795"
+},
+{
+"text": "Real friends / are *rare*. / Keep them close.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t01.wav",
+"mstart": 17.4,
+"id": "q0796"
+},
+{
+"text": "Be kind / to your *past* self.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 5.2,
+"id": "q0797"
+},
+{
+"text": "This is your *sign*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t08.wav",
+"mstart": 19.0,
+"id": "q0798"
+},
+{
+"text": "Relentless.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 34.8,
+"id": "q0799"
+},
+{
+"text": "Success is not final, / failure is not fatal: / it is the *courage* to continue that counts.",
+"by": "attributed to Winston Churchill",
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 19.3,
+"id": "q0800"
+},
+{
+"text": "Iron / sharpens / *iron*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 11.2,
+"id": "q0801"
+},
+{
+"text": "Be *bold*. / Be brave. / Be you.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 11.8,
+"id": "q0802"
+},
+{
+"text": "Your only competition / is the person / in the *mirror*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t08.wav",
+"mstart": 31.6,
+"id": "q0803"
+},
+{
+"text": "Live / so your *grave* is the only place you rest.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 11.4,
+"id": "q0804"
+},
+{
+"text": "First they ignore you, / then they laugh at you, / then they fight you, / then you *win*.",
+"by": "attributed to Gandhi",
+"g": false,
+"style": "paper",
+"music": "t01.wav",
+"mstart": 8.0,
+"id": "q0805"
+},
+{
+"text": "Every morning / is a *reset* button.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 35.9,
+"id": "q0806"
+},
+{
+"text": "The night / doesn't judge. / It *listens*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 9.2,
+"id": "q0807"
+},
+{
+"text": "Don't break / a bird's wing / and then tell it to *fly*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t14.wav",
+"mstart": 37.9,
+"id": "q0808"
+},
+{
+"text": "Sweet / but not *stupid*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 35.6,
+"id": "q0809"
+},
+{
+"text": "Choose / *who* you listen to.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t07.wav",
+"mstart": 20.6,
+"id": "q0810"
+},
+{
+"text": "Fame / is *loud*. / Respect is quiet.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t15.wav",
+"mstart": 23.6,
+"id": "q0811"
+},
+{
+"text": "Dream big. / Start *small*. / Act *now*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t08.wav",
+"mstart": 5.3,
+"id": "q0812"
+},
+{
+"text": "It does not matter how slowly you go / as long as you do not *stop*.",
+"by": "Confucius",
+"g": false,
+"style": "chart",
+"music": "t03.wav",
+"mstart": 18.4,
+"id": "q0813"
+},
+{
+"text": "Save / like you're *broke*. / Work / like you're hungry.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t05.wav",
+"mstart": 20.2,
+"id": "q0814"
+},
+{
+"text": "Grow so quietly / they think you *disappeared*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t01.wav",
+"mstart": 4.3,
+"id": "q0815"
+},
+{
+"text": "Friends / are the family / we *choose*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t08.wav",
+"mstart": 7.8,
+"id": "q0816"
+},
+{
+"text": "Call your *mom*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t08.wav",
+"mstart": 24.4,
+"id": "q0817"
+},
+{
+"text": "Not all wounds / are *visible*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 38.6,
+"id": "q0818"
+},
+{
+"text": "Limitless.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 29.2,
+"id": "q0819"
+},
+{
+"text": "Late nights. / *Big* dreams.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 16.8,
+"id": "q0820"
+},
+{
+"text": "Be the *gentleman* / they write books about.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 3.2,
+"id": "q0821"
+},
+{
+"text": "The last rep / is where / *growth* lives.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t09.wav",
+"mstart": 36.2,
+"id": "q0822"
+},
+{
+"text": "To go wrong in one's own way / is better / than to go right / in someone else's.",
+"by": "Fyodor Dostoevsky",
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 14.8,
+"id": "q0823"
+},
+{
+"text": "Rise / above.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 28.3,
+"id": "q0824"
+},
+{
+"text": "Everyone thinks of changing the world, / but no one thinks / of changing *himself*.",
+"by": "Leo Tolstoy",
+"g": false,
+"style": "noir",
+"music": "t05.wav",
+"mstart": 20.8,
+"id": "q0825"
+},
+{
+"text": "Kintsugi: / your breaks / are your *gold*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 9.2,
+"id": "q0826"
+},
+{
+"text": "Motivation / gets you started. / Habit / keeps you *going*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t09.wav",
+"mstart": 22.3,
+"id": "q0827"
+},
+{
+"text": "Bad vibes / don't go / with my *outfit*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 22.5,
+"id": "q0828"
+},
+{
+"text": "Gentle / but *unbreakable*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t09.wav",
+"mstart": 37.9,
+"id": "q0829"
+},
+{
+"text": "Losing people / taught me / how to *keep* myself.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 8.8,
+"id": "q0830"
+},
+{
+"text": "Two roads diverged in a wood, and I / took the one less travelled by, / and that has made all the *difference*.",
+"by": "Robert Frost",
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 34.9,
+"id": "q0831"
+},
+{
+"text": "Make peace / with your *past*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 20.3,
+"id": "q0832"
+},
+{
+"text": "Home / is a *feeling*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 25.5,
+"id": "q0833"
+},
+{
+"text": "Opportunities multiply / as they are *seized*.",
+"by": "Sun Tzu",
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 36.4,
+"id": "q0834"
+},
+{
+"text": "Little you / would be *amazed*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t10.wav",
+"mstart": 4.2,
+"id": "q0835"
+},
+{
+"text": "Make / your younger self / *proud*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 33.1,
+"id": "q0836"
+},
+{
+"text": "The version of you / they remember / is *dead*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t15.wav",
+"mstart": 18.6,
+"id": "q0837"
+},
+{
+"text": "Very little is needed / to make a *happy* life.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 26.1,
+"id": "q0838"
+},
+{
+"text": "Ship / it.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 39.3,
+"id": "q0839"
+},
+{
+"text": "Champions / are made / when *nobody* is watching.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t04.wav",
+"mstart": 37.6,
+"id": "q0840"
+},
+{
+"text": "Never explain / your *growth* / to people who knew the old you.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t11.wav",
+"mstart": 22.9,
+"id": "q0841"
+},
+{
+"text": "You don't have to / attend every argument / you're *invited* to.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t02.wav",
+"mstart": 23.8,
+"id": "q0842"
+},
+{
+"text": "Holidays / don't pause / *goals*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t11.wav",
+"mstart": 12.2,
+"id": "q0843"
+},
+{
+"text": "Distance yourself / from anything that *dims* your light.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 5.4,
+"id": "q0844"
+},
+{
+"text": "Out with the *old*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t16.wav",
+"mstart": 4.5,
+"id": "q0845"
+},
+{
+"text": "Be the *reason* / someone believes in good people.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t14.wav",
+"mstart": 19.3,
+"id": "q0846"
+},
+{
+"text": "Stop *shrinking* / to fit places / you've outgrown.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t11.wav",
+"mstart": 34.1,
+"id": "q0847"
+},
+{
+"text": "Fail *forward*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 27.0,
+"id": "q0848"
+},
+{
+"text": "Old ways / won't open / new *doors*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 20.7,
+"id": "q0849"
+},
+{
+"text": "We suffer more / in *imagination* / than in reality.",
+"by": "Seneca",
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 6.5,
+"id": "q0850"
+},
+{
+"text": "Vulnerability / is *courage*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t08.wav",
+"mstart": 24.9,
+"id": "q0851"
+},
+{
+"text": "Lessons / repeat / until *learned*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 3.5,
+"id": "q0852"
+},
+{
+"text": "A year from now / you'll wish / you started *today*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 32.5,
+"id": "q0853"
+},
+{
+"text": "Winners / are losers / who *got up*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 17.6,
+"id": "q0854"
+},
+{
+"text": "The ocean / doesn't *rush*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 37.0,
+"id": "q0855"
+},
+{
+"text": "Eat / like you *love* yourself.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 23.7,
+"id": "q0856"
+},
+{
+"text": "Help / without *announcing* it.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t11.wav",
+"mstart": 30.4,
+"id": "q0857"
+},
+{
+"text": "Experience / is the *teacher* / nobody wants.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 15.3,
+"id": "q0858"
+},
+{
+"text": "Compound / *effect*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t06.wav",
+"mstart": 38.5,
+"id": "q0859"
+},
+{
+"text": "You don't need / their *approval*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t08.wav",
+"mstart": 20.3,
+"id": "q0860"
+},
+{
+"text": "Whether you think you can, / or you think you can't, / you're *right*.",
+"by": "attributed to Henry Ford",
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 33.4,
+"id": "q0861"
+},
+{
+"text": "Knowing yourself / is the beginning / of all *wisdom*.",
+"by": "Aristotle",
+"g": false,
+"style": "typewriter",
+"music": "t13.wav",
+"mstart": 32.3,
+"id": "q0862"
+},
+{
+"text": "Not every person / you lose / is a *loss*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t02.wav",
+"mstart": 2.3,
+"id": "q0863"
+},
+{
+"text": "The stars / were always / *watching* over you.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 4.5,
+"id": "q0864"
+},
+{
+"text": "Out of suffering / have emerged / the *strongest* souls.",
+"by": "Kahlil Gibran",
+"g": false,
+"style": "moon",
+"music": "t03.wav",
+"mstart": 5.8,
+"id": "q0865"
+},
+{
+"text": "Leave people / *better* / than you found them.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 22.5,
+"id": "q0866"
+},
+{
+"text": "Smile. / They're watching / and *confused*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t09.wav",
+"mstart": 31.1,
+"id": "q0867"
+},
+{
+"text": "Your inner child / is *watching*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t09.wav",
+"mstart": 14.5,
+"id": "q0868"
+},
+{
+"text": "Broke / is temporary. / Poor / is a *mindset*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 27.3,
+"id": "q0869"
+},
+{
+"text": "The best time / to start / was yesterday. / The next best time / is *now*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t05.wav",
+"mstart": 3.5,
+"id": "q0870"
+},
+{
+"text": "Let them *misunderstand* you.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t12.wav",
+"mstart": 26.8,
+"id": "q0871"
+},
+{
+"text": "Rejection / is *redirection*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t07.wav",
+"mstart": 28.6,
+"id": "q0872"
+},
+{
+"text": "The bills / don't care / about your *mood*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 14.3,
+"id": "q0873"
+},
+{
+"text": "Posture / is *confidence*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 28.1,
+"id": "q0874"
+},
+{
+"text": "Real knowledge / is to know / the extent of one's *ignorance*.",
+"by": "Confucius",
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 28.4,
+"id": "q0875"
+},
+{
+"text": "Doubters / make the best *fuel*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t16.wav",
+"mstart": 4.9,
+"id": "q0876"
+},
+{
+"text": "You can't fake / *depth*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t02.wav",
+"mstart": 27.8,
+"id": "q0877"
+},
+{
+"text": "Some lessons / you only learn / by *losing*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t16.wav",
+"mstart": 23.8,
+"id": "q0878"
+},
+{
+"text": "Your vibe / attracts your *tribe*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 19.0,
+"id": "q0879"
+},
+{
+"text": "Own / less. / *Live* more.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t04.wav",
+"mstart": 15.3,
+"id": "q0880"
+},
+{
+"text": "Question / *everything*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 17.1,
+"id": "q0881"
+},
+{
+"text": "Make it so good / they *have* to talk about it.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 32.4,
+"id": "q0882"
+},
+{
+"text": "Go confidently / in the direction of your *dreams*.",
+"by": "Henry David Thoreau",
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 36.6,
+"id": "q0883"
+},
+{
+"text": "Spend time / with people / who make time *fly*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 13.2,
+"id": "q0884"
+},
+{
+"text": "Better to light a candle / than to curse the *darkness*.",
+"by": "proverb",
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 32.0,
+"id": "q0885"
+},
+{
+"text": "Excellence / is a *habit*.",
+"by": null,
+"g": false,
+"style": "chart",
+"music": "t02.wav",
+"mstart": 38.9,
+"id": "q0886"
+},
+{
+"text": "Silence is also / an *answer*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t16.wav",
+"mstart": 25.9,
+"id": "q0887"
+},
+{
+"text": "Trees / don't grow / *overnight*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 17.5,
+"id": "q0888"
+},
+{
+"text": "Solve / *problems*. / Get paid.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t15.wav",
+"mstart": 18.5,
+"id": "q0889"
+},
+{
+"text": "Be a voice, / not an *echo*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 7.6,
+"id": "q0890"
+},
+{
+"text": "You don't need more time. / You need fewer *excuses*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t07.wav",
+"mstart": 9.0,
+"id": "q0891"
+},
+{
+"text": "Imperfect / and *proud*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t06.wav",
+"mstart": 4.2,
+"id": "q0892"
+},
+{
+"text": "A man can be himself / only so long as he is *alone*.",
+"by": "Arthur Schopenhauer",
+"g": false,
+"style": "caps",
+"music": "t03.wav",
+"mstart": 23.3,
+"id": "q0893"
+},
+{
+"text": "Risk / it.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 33.2,
+"id": "q0894"
+},
+{
+"text": "Fearless.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 2.5,
+"id": "q0895"
+},
+{
+"text": "Be with someone / who makes peace / feel *exciting*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 20.9,
+"id": "q0896"
+},
+{
+"text": "The soul becomes dyed / with the colour of its *thoughts*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 29.3,
+"id": "q0897"
+},
+{
+"text": "Always forgive your enemies; / nothing annoys them / so *much*.",
+"by": "Oscar Wilde",
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 36.8,
+"id": "q0898"
+},
+{
+"text": "Burnout / is *not* a badge.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 35.8,
+"id": "q0899"
+},
+{
+"text": "Lift heavy. / Speak *softly*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t15.wav",
+"mstart": 2.4,
+"id": "q0900"
+},
+{
+"text": "You have power over your mind, / not outside events. / Realize this, and you will find *strength*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "moon",
+"music": "t14.wav",
+"mstart": 12.8,
+"id": "q0901"
+},
+{
+"text": "Scared / is just / *excited* / without the breath.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 35.1,
+"id": "q0902"
+},
+{
+"text": "Flowers / don't *compete*. / They just bloom.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 19.2,
+"id": "q0903"
+},
+{
+"text": "Learn / from everyone. / *Follow* no one.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 35.1,
+"id": "q0904"
+},
+{
+"text": "Even the finest sword / plunged into salt water / will eventually *rust*.",
+"by": "Sun Tzu",
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 21.1,
+"id": "q0905"
+},
+{
+"text": "Your scars / are proof / you *survived*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 19.9,
+"id": "q0906"
+},
+{
+"text": "To live is the rarest thing in the world. / Most people *exist*, / that is all.",
+"by": "Oscar Wilde",
+"g": false,
+"style": "noir",
+"music": "t01.wav",
+"mstart": 32.5,
+"id": "q0907"
+},
+{
+"text": "Respect is earned. / Loyalty is *returned*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t01.wav",
+"mstart": 12.3,
+"id": "q0908"
+},
+{
+"text": "The world / is *wide*. / Don't stay small.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t14.wav",
+"mstart": 9.8,
+"id": "q0909"
+},
+{
+"text": "Live / a *story* / worth telling.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t04.wav",
+"mstart": 9.9,
+"id": "q0910"
+},
+{
+"text": "Send / the *text*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 14.0,
+"id": "q0911"
+},
+{
+"text": "Trust / actions. / Not *words*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 12.2,
+"id": "q0912"
+},
+{
+"text": "Never argue with stupid people. / They will drag you down to their level / and beat you with *experience*.",
+"by": "attributed to Mark Twain",
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 13.5,
+"id": "q0913"
+},
+{
+"text": "Waste no more time / arguing what a good man should be. / *Be one*.",
+"by": "Marcus Aurelius",
+"g": false,
+"style": "noir",
+"music": "t16.wav",
+"mstart": 26.9,
+"id": "q0914"
+},
+{
+"text": "If they left once, / they knew the *way* out.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t14.wav",
+"mstart": 5.0,
+"id": "q0915"
+},
+{
+"text": "Jump. / Build / your wings / on the way *down*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 7.6,
+"id": "q0916"
+},
+{
+"text": "The man who removes a mountain / begins by carrying away / small stones.",
+"by": "Chinese proverb",
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 20.3,
+"id": "q0917"
+},
+{
+"text": "He who is brave / is *free*.",
+"by": "Seneca",
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 11.1,
+"id": "q0918"
+},
+{
+"text": "Yesterday I was clever, / so I wanted to change the world. / Today I am wise, / so I am changing *myself*.",
+"by": "attributed to Rumi",
+"g": false,
+"style": "moon",
+"music": "t13.wav",
+"mstart": 39.1,
+"id": "q0919"
+},
+{
+"text": "The caterpillar / didn't ask / for *permission*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t15.wav",
+"mstart": 14.5,
+"id": "q0920"
+},
+{
+"text": "Beautifully / *broken*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 11.2,
+"id": "q0921"
+},
+{
+"text": "Be quiet. / Let them *wonder*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t08.wav",
+"mstart": 15.8,
+"id": "q0922"
+},
+{
+"text": "The sun / will rise *again*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t05.wav",
+"mstart": 32.1,
+"id": "q0923"
+},
+{
+"text": "Tomorrow / you'll see / it *clearly*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t06.wav",
+"mstart": 23.0,
+"id": "q0924"
+},
+{
+"text": "Wisdom / is *paid* for.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 13.2,
+"id": "q0925"
+},
+{
+"text": "Obstacles / are *instructions*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t15.wav",
+"mstart": 31.0,
+"id": "q0926"
+},
+{
+"text": "No one / is too busy. / It's about *priorities*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t01.wav",
+"mstart": 37.2,
+"id": "q0927"
+},
+{
+"text": "Your worth / is not up for *negotiation*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 13.7,
+"id": "q0928"
+},
+{
+"text": "Look up. / The universe / is *bigger* than your problems.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t14.wav",
+"mstart": 20.0,
+"id": "q0929"
+},
+{
+"text": "Guard your *attention* / like it's gold.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 12.0,
+"id": "q0930"
+},
+{
+"text": "Overthinking / is the art / of creating problems / that *weren't* there.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t13.wav",
+"mstart": 2.1,
+"id": "q0931"
+},
+{
+"text": "A book must be / the axe / for the frozen *sea* within us.",
+"by": "Franz Kafka",
+"g": false,
+"style": "noir",
+"music": "t12.wav",
+"mstart": 34.4,
+"id": "q0932"
+},
+{
+"text": "The day you plant the seed / is not the day / you eat the *fruit*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t07.wav",
+"mstart": 31.6,
+"id": "q0933"
+},
+{
+"text": "You are not *stuck*. / You are just *comfortable*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t04.wav",
+"mstart": 6.6,
+"id": "q0934"
+},
+{
+"text": "What lies behind us / and what lies before us / are tiny matters / compared to what lies *within* us.",
+"by": "attributed to Emerson",
+"g": false,
+"style": "noir",
+"music": "t01.wav",
+"mstart": 24.2,
+"id": "q0935"
+},
+{
+"text": "Be *thankful*. / Someone is praying / for what you have.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 17.0,
+"id": "q0936"
+},
+{
+"text": "Wealth / is what you *don't* see.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t10.wav",
+"mstart": 12.0,
+"id": "q0937"
+},
+{
+"text": "Order / creates *freedom*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t14.wav",
+"mstart": 10.2,
+"id": "q0938"
+},
+{
+"text": "Wherever you go, / go with all your *heart*.",
+"by": "Confucius",
+"g": false,
+"style": "remember",
+"music": "t11.wav",
+"mstart": 12.8,
+"id": "q0939"
+},
+{
+"text": "What you seek / is seeking *you*.",
+"by": "attributed to Rumi",
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 20.3,
+"id": "q0940"
+},
+{
+"text": "Be someone / people *trust*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t09.wav",
+"mstart": 7.6,
+"id": "q0941"
+},
+{
+"text": "Protect / your *name*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t12.wav",
+"mstart": 33.5,
+"id": "q0942"
+},
+{
+"text": "Light / always *wins*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t13.wav",
+"mstart": 15.8,
+"id": "q0943"
+},
+{
+"text": "Stay / *grounded*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t11.wav",
+"mstart": 32.8,
+"id": "q0944"
+},
+{
+"text": "Reach out. / *Someone* cares.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t12.wav",
+"mstart": 28.6,
+"id": "q0945"
+},
+{
+"text": "Growth / is *uncomfortable* / for a reason.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t15.wav",
+"mstart": 19.0,
+"id": "q0946"
+},
+{
+"text": "Laugh / *louder*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 25.4,
+"id": "q0947"
+},
+{
+"text": "Fear / is a *compass*. / Walk toward it.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t03.wav",
+"mstart": 28.3,
+"id": "q0948"
+},
+{
+"text": "Intuition / is your soul / *whispering*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 32.3,
+"id": "q0949"
+},
+{
+"text": "Victorious warriors win first / and then go to war.",
+"by": "Sun Tzu",
+"g": false,
+"style": "noir",
+"music": "t02.wav",
+"mstart": 13.2,
+"id": "q0950"
+},
+{
+"text": "Sunsets / are proof / that endings / can be *beautiful*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 28.7,
+"id": "q0951"
+},
+{
+"text": "Be / a *beginner* again.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 25.8,
+"id": "q0952"
+},
+{
+"text": "Logging off / is *self-respect*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t16.wav",
+"mstart": 32.6,
+"id": "q0953"
+},
+{
+"text": "Drop / by drop / the ocean *fills*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t11.wav",
+"mstart": 37.5,
+"id": "q0954"
+},
+{
+"text": "What's meant for you / will *find* you.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t07.wav",
+"mstart": 13.6,
+"id": "q0955"
+},
+{
+"text": "Midnight / is where / honesty *lives*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t12.wav",
+"mstart": 6.0,
+"id": "q0956"
+},
+{
+"text": "Some people / will only love you / as long as you *fit* their needs.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t14.wav",
+"mstart": 32.4,
+"id": "q0957"
+},
+{
+"text": "To live is to suffer. / To survive is to find some *meaning* / in the suffering.",
+"by": "attributed to Nietzsche",
+"g": false,
+"style": "moon",
+"music": "t01.wav",
+"mstart": 26.1,
+"id": "q0958"
+},
+{
+"text": "The finish line / is *just* ahead.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t03.wav",
+"mstart": 20.1,
+"id": "q0959"
+},
+{
+"text": "Happiness depends / upon *ourselves*.",
+"by": "Aristotle",
+"g": false,
+"style": "caps",
+"music": "t05.wav",
+"mstart": 6.7,
+"id": "q0960"
+},
+{
+"text": "Think / in *decades*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t14.wav",
+"mstart": 3.8,
+"id": "q0961"
+},
+{
+"text": "Try / something / *new* today.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t10.wav",
+"mstart": 25.6,
+"id": "q0962"
+},
+{
+"text": "Strong hearts / are built / in *quiet* rooms.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t04.wav",
+"mstart": 24.4,
+"id": "q0963"
+},
+{
+"text": "Do it / with *passion* / or not at all.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t13.wav",
+"mstart": 18.5,
+"id": "q0964"
+},
+{
+"text": "Trust / takes years to build, / seconds to *break*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t02.wav",
+"mstart": 16.7,
+"id": "q0965"
+},
+{
+"text": "Hug your *dad*.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t02.wav",
+"mstart": 39.6,
+"id": "q0966"
+},
+{
+"text": "Midnight / is for *dreamers*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t04.wav",
+"mstart": 3.1,
+"id": "q0967"
+},
+{
+"text": "Execution / is *everything*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t16.wav",
+"mstart": 37.2,
+"id": "q0968"
+},
+{
+"text": "Steel / is forged / in *heat*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t03.wav",
+"mstart": 32.5,
+"id": "q0969"
+},
+{
+"text": "The view / is worth / the *climb*.",
+"by": null,
+"g": true,
+"style": "chart",
+"music": "t09.wav",
+"mstart": 31.6,
+"id": "q0970"
+},
+{
+"text": "Learn / and *move* on.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t13.wav",
+"mstart": 22.6,
+"id": "q0971"
+},
+{
+"text": "Your time / is *coming*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t12.wav",
+"mstart": 19.3,
+"id": "q0972"
+},
+{
+"text": "He who has a why to live / can bear almost any *how*.",
+"by": "Friedrich Nietzsche",
+"g": false,
+"style": "chart",
+"music": "t06.wav",
+"mstart": 5.4,
+"id": "q0973"
+},
+{
+"text": "Well done / is better than / well *said*.",
+"by": "Benjamin Franklin",
+"g": false,
+"style": "typewriter",
+"music": "t15.wav",
+"mstart": 5.1,
+"id": "q0974"
+},
+{
+"text": "Tell me and I forget. / Teach me and I remember. / Involve me / and I *learn*.",
+"by": "attributed to Benjamin Franklin",
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 8.0,
+"id": "q0975"
+},
+{
+"text": "Our doubts are traitors, / and make us lose the good we oft might win / by fearing to *attempt*.",
+"by": "William Shakespeare",
+"g": false,
+"style": "typewriter",
+"music": "t14.wav",
+"mstart": 8.0,
+"id": "q0976"
+},
+{
+"text": "Experience / is simply the name / we give our *mistakes*.",
+"by": "Oscar Wilde",
+"g": false,
+"style": "paper",
+"music": "t06.wav",
+"mstart": 39.7,
+"id": "q0977"
+},
+{
+"text": "Small steps / every single *day*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t08.wav",
+"mstart": 33.1,
+"id": "q0978"
+},
+{
+"text": "Some people / are *seasons*. / Some are roots.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t04.wav",
+"mstart": 27.0,
+"id": "q0979"
+},
+{
+"text": "Pause / before you *speak*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t02.wav",
+"mstart": 34.3,
+"id": "q0980"
+},
+{
+"text": "Not everyone / deserves a *front-row* seat / to your life.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 12.0,
+"id": "q0981"
+},
+{
+"text": "Wait. / *Watch*. / Strike.",
+"by": null,
+"g": false,
+"style": "paper",
+"music": "t16.wav",
+"mstart": 14.7,
+"id": "q0982"
+},
+{
+"text": "The night / is darkest / before the *dawn*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t15.wav",
+"mstart": 18.9,
+"id": "q0983"
+},
+{
+"text": "The night / knows every version / of you.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t04.wav",
+"mstart": 21.7,
+"id": "q0984"
+},
+{
+"text": "Never forget / where you *came* from.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t09.wav",
+"mstart": 30.8,
+"id": "q0985"
+},
+{
+"text": "Think / three *moves* ahead.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t05.wav",
+"mstart": 10.3,
+"id": "q0986"
+},
+{
+"text": "Walk / like you *own* it.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t12.wav",
+"mstart": 20.2,
+"id": "q0987"
+},
+{
+"text": "Some people / are lessons / dressed up as *love*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t16.wav",
+"mstart": 2.6,
+"id": "q0988"
+},
+{
+"text": "Not everybody / is meant to *stay*.",
+"by": null,
+"g": false,
+"style": "remember",
+"music": "t02.wav",
+"mstart": 34.1,
+"id": "q0989"
+},
+{
+"text": "Nobody cares. / Work *harder*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 3.4,
+"id": "q0990"
+},
+{
+"text": "Someday / is not / a day of the *week*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t14.wav",
+"mstart": 24.5,
+"id": "q0991"
+},
+{
+"text": "Calm / *chaos*.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t01.wav",
+"mstart": 2.5,
+"id": "q0992"
+},
+{
+"text": "We know what we are, / but know not / what we may *be*.",
+"by": "William Shakespeare",
+"g": false,
+"style": "noir",
+"music": "t05.wav",
+"mstart": 11.9,
+"id": "q0993"
+},
+{
+"text": "The gym / is my *therapy*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 30.6,
+"id": "q0994"
+},
+{
+"text": "Hell is empty / and all the devils / are *here*.",
+"by": "William Shakespeare",
+"g": false,
+"style": "caps",
+"music": "t01.wav",
+"mstart": 9.8,
+"id": "q0995"
+},
+{
+"text": "The kindest people / have usually / been through *hell*.",
+"by": null,
+"g": false,
+"style": "caps",
+"music": "t10.wav",
+"mstart": 32.0,
+"id": "q0996"
+},
+{
+"text": "Long game. / *Always*.",
+"by": null,
+"g": false,
+"style": "moon",
+"music": "t08.wav",
+"mstart": 17.3,
+"id": "q0997"
+},
+{
+"text": "You become / the *five* people / you spend most time with.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t08.wav",
+"mstart": 4.8,
+"id": "q0998"
+},
+{
+"text": "Beginners / see *possibilities*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t03.wav",
+"mstart": 19.7,
+"id": "q0999"
+},
+{
+"text": "Your name / is your *brand*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t01.wav",
+"mstart": 13.4,
+"id": "q1000"
+},
+{
+"text": "Become / *unbothered*.",
+"by": null,
+"g": false,
+"style": "oneword",
+"music": "t06.wav",
+"mstart": 16.4,
+"id": "q1001"
+},
+{
+"text": "Be the person / you needed when you were *younger*.",
+"by": null,
+"g": false,
+"style": "typewriter",
+"music": "t01.wav",
+"mstart": 31.6,
+"id": "q1002"
+},
+{
+"text": "Becoming.",
+"by": null,
+"g": false,
+"style": "noir",
+"music": "t14.wav",
+"mstart": 24.5,
+"id": "q1003"
+},
+{
+"text": "Life can only be understood backwards; / but it must be lived *forwards*.",
+"by": "Søren Kierkegaard",
+"g": false,
+"style": "noir",
+"music": "t11.wav",
+"mstart": 14.5,
+"id": "q1004"
+}
+]

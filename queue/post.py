@@ -6,9 +6,11 @@ import json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-API = "https://graph.instagram.com/v21.0"
-UID, TOKEN = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
-D = os.path.dirname(os.path.abspath(__file__))
+UID, TOKEN = os.environ.get("IG_USER_ID", ""), os.environ.get("IG_TOKEN", "")
+# Instagram-login tokens start with "IG"; system-user / Facebook-login tokens use graph.facebook.com
+API = ("https://graph.instagram.com/v21.0" if TOKEN.startswith("IG") else "https://graph.facebook.com/v21.0")
+D = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
+URL_FROM, URL_TO = os.environ.get("URL_FROM", ""), os.environ.get("URL_TO", "")
 TZ = ZoneInfo("Africa/Casablanca")
 MAX_PER_RUN = 3
 
@@ -27,7 +29,8 @@ def call(method, path, **params):
         return {"error": json.loads(e.read() or b"{}").get("error", {"message": str(e)})}
 
 def post(item):
-    p = {"media_type": "REELS", "video_url": item["url"], "caption": item["caption"], "share_to_feed": "true"}
+    url = item["url"].replace(URL_FROM, URL_TO) if URL_FROM else item["url"]
+    p = {"media_type": "REELS", "video_url": url, "caption": item["caption"], "share_to_feed": "true"}
     if item.get("thumb_offset"): p["thumb_offset"] = item["thumb_offset"]
     c = call("POST", f"{UID}/media", **p)
     if "error" in c: return None, c["error"].get("message")
@@ -43,12 +46,18 @@ def post(item):
     if "error" in r: return None, r["error"].get("message")
     return r["id"], None
 
-def main():
+def due(extra=0):
     s = json.load(open(f"{D}/schedule.json")); p = json.load(open(f"{D}/posted.json"))
-    now = datetime.now(TZ).replace(tzinfo=None) + timedelta(minutes=20)
-    due = [i for i in s if str(i["n"]) not in p and datetime.fromisoformat(i["when"]) <= now][:MAX_PER_RUN]
-    if not due: print("nothing due"); return
-    for it in due:
+    now = datetime.now(TZ).replace(tzinfo=None) + timedelta(minutes=20 + extra)
+    return [i for i in s if str(i["n"]) not in p and datetime.fromisoformat(i["when"]) <= now][:MAX_PER_RUN + (1 if extra else 0)]
+
+def main():
+    if not os.path.exists(f"{D}/ENABLED") or not os.environ.get("IG_TOKEN"):
+        print(f"posting not enabled yet (needs {D}/ENABLED and the token secret)"); return
+    p = json.load(open(f"{D}/posted.json"))
+    items = due()
+    if not items: print("nothing due"); return
+    for it in items:
         mid, err = post(it)
         if err:
             print(f"n={it['n']} FAILED: {err}")

@@ -1,0 +1,42 @@
+name: Post quote reels (after.midnight.minds)
+on:
+  schedule:
+    - cron: "46 * * * *"   # every hour; only what is due gets made and posted
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: post-quotes
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "queue\nqqueue" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Make the due reels
+        if: ${{ hashFiles('qqueue/ENABLED') != '' }}
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip -q install pillow numpy
+          python qqueue/prep.py
+      - name: Publish them at a public link (branch media-q, replaced every run)
+        if: ${{ hashFiles('qqueue/ENABLED') != '' }}
+        run: |
+          [ -n "$(ls media/q 2>/dev/null)" ] || exit 0
+          cd media && git init -q -b media-q && git add q
+          git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "due quote reels"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" media-q
+          sleep 20
+      - run: python queue/post.py qqueue
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID_Q }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN_Q }}
+          URL_FROM: https://raw.githubusercontent.com/azaza145/15-second-tech-reels/main/q/
+          URL_TO: https://raw.githubusercontent.com/${{ github.repository }}/media-q/q/
+      - name: Save progress
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add qqueue/posted.json
+          git diff --cached --quiet || (git commit -m "Record posted quote reels" && git pull -q --rebase && git push)
