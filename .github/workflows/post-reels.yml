@@ -1,7 +1,7 @@
 name: Post reels to Instagram
 on:
   schedule:
-    - cron: "25 * * * *"   # every hour; post.py only posts what is due (48/day, 09:00-00:40 Casablanca)
+    - cron: "25 * * * *"   # every hour; post.py only posts what is due (48/day, 09:00-00:40 Casablanca) - schedule enabled by owner
   workflow_dispatch: {}
 permissions:
   contents: write
