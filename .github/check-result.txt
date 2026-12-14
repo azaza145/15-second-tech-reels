@@ -1,11 +1,11 @@
-Mon Dec 14 13:49:32 UTC 2026
-main: graph.instagram.com/1.78414277842504E+16 -> ERROR Invalid OAuth access token - Cannot parse access token
+Mon Dec 14 13:58:49 UTC 2026
+main: graph.instagram.com/17841427784250425 -> ERROR Invalid OAuth access token - Cannot parse access token
 main: graph.instagram.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
-main: graph.facebook.com/1.78414277842504E+16 -> ERROR Invalid OAuth access token - Cannot parse access token
+main: graph.facebook.com/17841427784250425 -> ERROR Invalid OAuth access token - Cannot parse access token
 main: graph.facebook.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
 main token starts with: 1784, length 17
-quotes: graph.instagram.com/1.78414465467919E+16 -> ERROR Invalid OAuth access token - Cannot parse access token
+quotes: graph.instagram.com/17841446546791913 -> ERROR Invalid OAuth access token - Cannot parse access token
 quotes: graph.instagram.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
-quotes: graph.facebook.com/1.78414465467919E+16 -> ERROR Invalid OAuth access token - Cannot parse access token
+quotes: graph.facebook.com/17841446546791913 -> ERROR Invalid OAuth access token - Cannot parse access token
 quotes: graph.facebook.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
 quotes token starts with: 1784, length 17
