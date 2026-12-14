@@ -1,0 +1,26 @@
+name: Post reels to Instagram
+on:
+  schedule:
+    - cron: "25 * * * *"   # every hour; post.py only posts what is due (48/day, 09:00-00:40 Casablanca)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: post-reels
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: queue }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python queue/post.py
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Save progress
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add queue/posted.json
+          git diff --cached --quiet || (git commit -m "Record posted reels" && git push)

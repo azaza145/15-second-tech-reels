@@ -1,0 +1,63 @@
+"""Posts due reels to Instagram via the Instagram Graph API (Instagram Login).
+Runs in GitHub Actions every hour. Secrets: IG_USER_ID, IG_TOKEN.
+Reads queue/schedule.json, records results in queue/posted.json. Max 3 per run,
+and it stops for the day if Instagram says the 50-per-24h limit is reached."""
+import json, os, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+API = "https://graph.instagram.com/v21.0"
+UID, TOKEN = os.environ["IG_USER_ID"], os.environ["IG_TOKEN"]
+D = os.path.dirname(os.path.abspath(__file__))
+TZ = ZoneInfo("Africa/Casablanca")
+MAX_PER_RUN = 3
+
+def call(method, path, **params):
+    params["access_token"] = TOKEN
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        return {"error": json.loads(e.read() or b"{}").get("error", {"message": str(e)})}
+
+def post(item):
+    p = {"media_type": "REELS", "video_url": item["url"], "caption": item["caption"], "share_to_feed": "true"}
+    if item.get("thumb_offset"): p["thumb_offset"] = item["thumb_offset"]
+    c = call("POST", f"{UID}/media", **p)
+    if "error" in c: return None, c["error"].get("message")
+    cid = c["id"]
+    for _ in range(40):                      # wait up to ~10 min for Instagram to process the video
+        st = call("GET", cid, fields="status_code").get("status_code")
+        if st == "FINISHED": break
+        if st in ("ERROR", "EXPIRED"): return None, f"container {st}"
+        time.sleep(15)
+    else:
+        return None, "processing timeout"
+    r = call("POST", f"{UID}/media_publish", creation_id=cid)
+    if "error" in r: return None, r["error"].get("message")
+    return r["id"], None
+
+def main():
+    s = json.load(open(f"{D}/schedule.json")); p = json.load(open(f"{D}/posted.json"))
+    now = datetime.now(TZ).replace(tzinfo=None) + timedelta(minutes=20)
+    due = [i for i in s if str(i["n"]) not in p and datetime.fromisoformat(i["when"]) <= now][:MAX_PER_RUN]
+    if not due: print("nothing due"); return
+    for it in due:
+        mid, err = post(it)
+        if err:
+            print(f"n={it['n']} FAILED: {err}")
+            if "too many" in err.lower() or "maximal" in err.lower() or "limit" in err.lower():
+                break                                    # daily cap hit; try next hour
+            continue
+        p[str(it["n"])] = {"media_id": mid, "at": datetime.now(timezone.utc).isoformat()}
+        json.dump(p, open(f"{D}/posted.json", "w"), indent=1)
+        print(f"n={it['n']} posted {mid}")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,13 @@
+name: Keep Instagram token alive
+on:
+  schedule:
+    - cron: "0 6 * * 1"    # every Monday: extends the 60-day token
+  workflow_dispatch: {}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_TOKEN}" -o /dev/null && echo refreshed
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
