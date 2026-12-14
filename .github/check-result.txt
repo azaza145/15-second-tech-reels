@@ -1,3 +1,11 @@
-Mon Dec 14 13:46:39 UTC 2026
-main: graph.facebook.com -> ERROR Unsupported get request. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
-quotes: graph.facebook.com -> ERROR Unsupported get request. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
+Mon Dec 14 13:48:03 UTC 2026
+main: graph.instagram.com/ -> ERROR Invalid OAuth 2.0 Access Token
+main: graph.instagram.com/me -> ERROR Invalid OAuth 2.0 Access Token
+main: graph.facebook.com/ -> ERROR Unsupported get request. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
+main: graph.facebook.com/me -> ERROR An active access token must be used to query information about the current user.
+main token starts with: , length 0
+quotes: graph.instagram.com/ -> ERROR Invalid OAuth 2.0 Access Token
+quotes: graph.instagram.com/me -> ERROR Invalid OAuth 2.0 Access Token
+quotes: graph.facebook.com/ -> ERROR Unsupported get request. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
+quotes: graph.facebook.com/me -> ERROR An active access token must be used to query information about the current user.
+quotes token starts with: , length 0
