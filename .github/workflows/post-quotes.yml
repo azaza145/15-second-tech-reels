@@ -32,7 +32,7 @@ jobs:
       - run: python queue/post.py qqueue
         env:
           IG_USER_ID: "17841446546791913"
-          IG_TOKEN: ${{ secrets.IG_TOKEN_Q || secrets.LE_JETON }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN_M || secrets.IG_TOKEN_Q }}
           URL_FROM: https://raw.githubusercontent.com/azaza145/15-second-tech-reels/main/q/
           URL_TO: https://raw.githubusercontent.com/${{ github.repository }}/media-q/q/
       - name: Save progress

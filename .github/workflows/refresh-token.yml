@@ -12,5 +12,5 @@ jobs:
             case "$T" in IG*) curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$T" -o /dev/null && echo refreshed;; esac
           done
         env:
-          T1: ${{ secrets.IG_TOKEN || secrets.SON_JETON }}
-          T2: ${{ secrets.IG_TOKEN_Q || secrets.LE_JETON }}
+          T1: ${{ secrets.IG_TOKEN_15 || secrets.IG_TOKEN }}
+          T2: ${{ secrets.IG_TOKEN_M || secrets.IG_TOKEN_Q }}

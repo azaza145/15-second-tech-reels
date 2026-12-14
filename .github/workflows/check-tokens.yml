@@ -21,6 +21,6 @@ jobs:
           git add .github/check-result.txt && git commit -qm "Token check result" && git pull -q --rebase && git push
         env:
           U1: "17841427784250425"
-          T1: ${{ secrets.IG_TOKEN || secrets.SON_JETON }}
+          T1: ${{ secrets.IG_TOKEN_15 || secrets.IG_TOKEN }}
           U2: "17841446546791913"
-          T2: ${{ secrets.IG_TOKEN_Q || secrets.LE_JETON }}
+          T2: ${{ secrets.IG_TOKEN_M || secrets.IG_TOKEN_Q }}
