@@ -1,7 +1,7 @@
 name: Post quote reels (after.midnight.minds)
 on:
   schedule:
-    - cron: "46 * * * *"   # every hour; only what is due gets made and posted
+    - cron: "46 * * * *"   # every hour; only what is due gets made and posted - schedule enabled by owner
   workflow_dispatch: {}
 permissions:
   contents: write
