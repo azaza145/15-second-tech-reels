@@ -13,7 +13,7 @@ D = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(os.pa
 URL_FROM, URL_TO = os.environ.get("URL_FROM", ""), os.environ.get("URL_TO", "")
 TZ = ZoneInfo("Africa/Casablanca")
 MAX_PER_RUN = 3
-CAP_24H = 48          # Instagram allows 50 posts (Reels + Stories) per 24h; keep room for the daily Story
+CAP_24H = 46          # Instagram allows 50 posts (Reels + Stories) per 24h; keep room for the daily Story
 
 def call(method, path, **params):
     params["access_token"] = TOKEN
