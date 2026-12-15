@@ -13,6 +13,7 @@ D = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(os.pa
 URL_FROM, URL_TO = os.environ.get("URL_FROM", ""), os.environ.get("URL_TO", "")
 TZ = ZoneInfo("Africa/Casablanca")
 MAX_PER_RUN = 3
+CAP_24H = 46          # Instagram allows 50 posts (Reels + Stories) per 24h; keep room for the daily Story
 
 def call(method, path, **params):
     params["access_token"] = TOKEN
@@ -55,7 +56,11 @@ def main():
     if not os.path.exists(f"{D}/ENABLED") or not os.environ.get("IG_TOKEN"):
         print(f"posting not enabled yet (needs {D}/ENABLED and the token secret)"); return
     p = json.load(open(f"{D}/posted.json"))
-    items = due()
+    cut = datetime.now(timezone.utc) - timedelta(hours=24)
+    recent = sum(1 for v in p.values() if isinstance(v, dict) and v.get("at") and datetime.fromisoformat(v["at"]) > cut)
+    room = CAP_24H - recent
+    if room <= 0: print(f"{recent} posts in the last 24h; waiting (cap {CAP_24H})"); return
+    items = due()[:room]
     if not items: print("nothing due"); return
     for it in items:
         mid, err = post(it)
