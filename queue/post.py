@@ -52,12 +52,17 @@ def due(extra=0):
     now = datetime.now(TZ).replace(tzinfo=None) + timedelta(minutes=20 + extra)
     return [i for i in s if str(i["n"]) not in p and datetime.fromisoformat(i["when"]) <= now][:MAX_PER_RUN + (1 if extra else 0)]
 
+def when_utc(t):
+    """Older entries were saved without a time zone; read those as UTC."""
+    d = datetime.fromisoformat(t)
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
 def main():
     if not os.path.exists(f"{D}/ENABLED") or not os.environ.get("IG_TOKEN"):
         print(f"posting not enabled yet (needs {D}/ENABLED and the token secret)"); return
     p = json.load(open(f"{D}/posted.json"))
     cut = datetime.now(timezone.utc) - timedelta(hours=24)
-    recent = sum(1 for v in p.values() if isinstance(v, dict) and v.get("at") and datetime.fromisoformat(v["at"]) > cut)
+    recent = sum(1 for v in p.values() if isinstance(v, dict) and v.get("at") and when_utc(v["at"]) > cut)
     room = CAP_24H - recent
     if room <= 0: print(f"{recent} posts in the last 24h; waiting (cap {CAP_24H})"); return
     items = due()[:room]

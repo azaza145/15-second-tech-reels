@@ -15,7 +15,7 @@ jobs:
           chk() { for H in graph.instagram.com graph.facebook.com; do for P in "$1?fields=username" "me?fields=id,username,user_id,name"; do
               R=$(curl -s "https://$H/v21.0/$P&access_token=$2" | python3 -c "import sys,json;d=json.load(sys.stdin);e=d.get('error');print('ERROR '+e.get('message','?')[:120] if e else json.dumps(d))")
               echo "$3: $H/${P%%\?*} -> $R"; done; done; echo "$3 token starts with: ${2:0:4}, length ${#2}"; }
-          { date -u; chk "$U1" "$T1" main; chk "$U2" "$T2" quotes; chk "$U3" "$T1" islam-with-main; chk "$U3" "$T2" islam-with-quotes; } > .github/check-result.txt
+          { date -u; for T in "$T1" "$T2"; do curl -s "https://graph.facebook.com/v21.0/me/permissions?access_token=$T" | python3 -c "import sys,json;print('scopes:',[x['permission'] for x in json.load(sys.stdin).get('data',[]) if x['status']=='granted'])"; done; chk "$U1" "$T1" main; chk "$U2" "$T2" quotes; chk "$U3" "$T1" islam-with-main; chk "$U3" "$T2" islam-with-quotes; } > .github/check-result.txt
           cat .github/check-result.txt
           git config user.name reels-bot; git config user.email reels-bot@users.noreply.github.com
           git add .github/check-result.txt && git commit -qm "Token check result" && git pull -q --rebase && git push
