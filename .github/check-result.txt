@@ -1,4 +1,6 @@
-Tue Dec 22 18:44:22 UTC 2026
+Tue Dec 22 18:45:16 UTC 2026
+scopes: ['ads_management', 'ads_read', 'instagram_basic', 'instagram_manage_comments', 'instagram_content_publish', 'instagram_manage_messages', 'public_profile']
+scopes: ['ads_management', 'ads_read', 'instagram_basic', 'instagram_manage_comments', 'instagram_content_publish', 'instagram_manage_messages', 'public_profile']
 main: graph.instagram.com/17841427784250425 -> ERROR Invalid OAuth access token - Cannot parse access token
 main: graph.instagram.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
 main: graph.facebook.com/17841427784250425 -> {"id": "17841427784250425", "username": "15.second.tech"}
