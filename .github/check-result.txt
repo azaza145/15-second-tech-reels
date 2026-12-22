@@ -1,4 +1,4 @@
-Mon Dec 14 14:00:18 UTC 2026
+Tue Dec 22 18:44:22 UTC 2026
 main: graph.instagram.com/17841427784250425 -> ERROR Invalid OAuth access token - Cannot parse access token
 main: graph.instagram.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
 main: graph.facebook.com/17841427784250425 -> {"id": "17841427784250425", "username": "15.second.tech"}
@@ -9,3 +9,13 @@ quotes: graph.instagram.com/me -> ERROR Invalid OAuth access token - Cannot pars
 quotes: graph.facebook.com/17841446546791913 -> {"id": "17841446546791913", "username": "after.midnight.minds"}
 quotes: graph.facebook.com/me -> ERROR (#100) Tried accessing nonexisting field (user_id)
 quotes token starts with: EAAV, length 259
+islam-with-main: graph.instagram.com/17841476170147442 -> ERROR Invalid OAuth access token - Cannot parse access token
+islam-with-main: graph.instagram.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
+islam-with-main: graph.facebook.com/17841476170147442 -> ERROR Unsupported get request. Object with ID '17841476170147442' does not exist, cannot be loaded due to missing permissions,
+islam-with-main: graph.facebook.com/me -> ERROR (#100) Tried accessing nonexisting field (user_id)
+islam-with-main token starts with: EAAV, length 264
+islam-with-quotes: graph.instagram.com/17841476170147442 -> ERROR Invalid OAuth access token - Cannot parse access token
+islam-with-quotes: graph.instagram.com/me -> ERROR Invalid OAuth access token - Cannot parse access token
+islam-with-quotes: graph.facebook.com/17841476170147442 -> ERROR Unsupported get request. Object with ID '17841476170147442' does not exist, cannot be loaded due to missing permissions,
+islam-with-quotes: graph.facebook.com/me -> ERROR (#100) Tried accessing nonexisting field (user_id)
+islam-with-quotes token starts with: EAAV, length 259
