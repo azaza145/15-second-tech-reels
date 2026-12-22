@@ -1,0 +1,38 @@
+name: Post Islamic Q&A reels (soal.wa.jawab.islami)
+on:
+  schedule:
+    - cron: "8 * * * *"   # every hour; idle until iqueue/ENABLED exists
+  workflow_dispatch: {}
+  push:
+    paths: ["iqueue/ENABLED"]   # adding this file starts the hourly chain
+permissions:
+  contents: write
+  actions: write
+concurrency: post-islam
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "queue\niqueue" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python queue/post.py iqueue
+        env:
+          IG_USER_ID: "17841476170147442"
+          IG_TOKEN: ${{ secrets.IG_TOKEN_I || secrets.IG_TOKEN_15 }}
+      - name: Save progress
+        if: ${{ always() }}
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add iqueue/posted.json
+          git diff --cached --quiet || (git commit -m "Record posted Islamic reels" && git pull -q --rebase && git push)
+      - name: Start the next hourly run (GitHub's cron does not fire for this repo)
+        if: ${{ always() && github.event_name != 'schedule' && hashFiles('iqueue/ENABLED') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          m=$(( $(date -u +%s) / 60 % 60 )); w=$(( (8 - m + 60) % 60 * 60 )); [ $w -lt 300 ] && w=$((w + 3600))
+          sleep $w
+          gh workflow run post-islam.yml --ref main -R ${{ github.repository }}
