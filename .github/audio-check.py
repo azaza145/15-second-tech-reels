@@ -12,5 +12,4 @@ for name, uid, tok in A:
                 d = json.load(urllib.request.urlopen(f"https://{host}/{v}/ig_audio?" + urllib.parse.urlencode(p), timeout=40))
             except urllib.error.HTTPError as e:
                 d = json.loads(e.read() or b"{}")
-            s = json.dumps(d.get("error") or [{k: x[k] for k in x if "url" not in k and "uri" not in k} for x in d.get("data", d if isinstance(d, list) else [])][:12], ensure_ascii=False)
-            print(repr(q), v, len(d.get("data", [])), s.replace(tok, "***")[:2500])
+            print(repr(q), list(d), json.dumps(d, ensure_ascii=False).replace(tok, "***")[:900 if q else 3000])
