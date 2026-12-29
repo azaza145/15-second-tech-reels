@@ -1,0 +1,20 @@
+name: Check Instagram song library (posts nothing)
+on:
+  push:
+    branches: ["claude/audio-check"]
+    paths: [".github/audio-check.py"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github }
+      - run: |
+          python3 .github/audio-check.py > .github/audio-result.txt
+          git config user.name reels-bot; git config user.email reels-bot@users.noreply.github.com
+          git add .github/audio-result.txt && git commit -qm "Song library check result" && git push
+        env:
+          T1: ${{ secrets.IG_TOKEN_15 || secrets.IG_TOKEN }}
+          T2: ${{ secrets.IG_TOKEN_M || secrets.IG_TOKEN_Q }}
