@@ -1,0 +1,16 @@
+== tech graph.facebook.com
+'' v25.0 0 []
+'Interstellar' v25.0 0 []
+'Hans Zimmer' v25.0 0 []
+'The Weeknd' v25.0 0 []
+'Billie Eilish' v25.0 0 []
+'phonk' v25.0 0 []
+'suspense' v25.0 0 []
+== quotes graph.facebook.com
+'' v25.0 0 []
+'Interstellar' v25.0 0 []
+'Hans Zimmer' v25.0 0 []
+'The Weeknd' v25.0 0 []
+'Billie Eilish' v25.0 0 []
+'phonk' v25.0 0 []
+'suspense' v25.0 0 []
