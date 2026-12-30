@@ -15,10 +15,10 @@ TZ = ZoneInfo("Africa/Casablanca")
 MAX_PER_RUN = 3
 CAP_24H = 46          # Instagram allows 50 posts (Reels + Stories) per 24h; keep room for the daily Story
 
-def call(method, path, **params):
+def call(method, path, api=API, **params):
     params["access_token"] = TOKEN
     data = urllib.parse.urlencode(params).encode()
-    url = f"{API}/{path}"
+    url = f"{api}/{path}"
     if method == "GET":
         req = urllib.request.Request(url + "?" + data.decode())
     else:
@@ -29,20 +29,32 @@ def call(method, path, **params):
     except urllib.error.HTTPError as e:
         return {"error": json.loads(e.read() or b"{}").get("error", {"message": str(e)})}
 
+def make(p, **extra):
+    """Creates the video container and waits until Instagram has processed it."""
+    c = call("POST", f"{UID}/media", **p, **extra)
+    if "error" in c: return None, c["error"].get("message")
+    for _ in range(40):                      # wait up to ~10 min
+        st = call("GET", c["id"], fields="status_code").get("status_code")
+        if st == "FINISHED": return c["id"], None
+        if st in ("ERROR", "EXPIRED"): return None, f"container {st}"
+        time.sleep(15)
+    return None, "processing timeout"
+
 def post(item):
+    """item["audio"] = {"audio_id", "audio_volume", "video_volume"} puts an Instagram song under the
+    speaker. If Instagram refuses the song, the reel is posted without it."""
     url = item["url"].replace(URL_FROM, URL_TO) if URL_FROM else item["url"]
     p = {"media_type": "REELS", "video_url": url, "caption": item["caption"], "share_to_feed": "true"}
     if item.get("thumb_offset"): p["thumb_offset"] = item["thumb_offset"]
-    c = call("POST", f"{UID}/media", **p)
-    if "error" in c: return None, c["error"].get("message")
-    cid = c["id"]
-    for _ in range(40):                      # wait up to ~10 min for Instagram to process the video
-        st = call("GET", cid, fields="status_code").get("status_code")
-        if st == "FINISHED": break
-        if st in ("ERROR", "EXPIRED"): return None, f"container {st}"
-        time.sleep(15)
-    else:
-        return None, "processing timeout"
+    cid = None
+    item.pop("song", None)
+    if item.get("audio"):
+        cid, err = make(p, api="https://graph.facebook.com/v25.0", audio_configuration=json.dumps(item["audio"]))
+        item["song"] = bool(cid)
+        print(f"n={item['n']} song {'attached' if cid else 'refused: ' + str(err)}")
+    if not cid:
+        cid, err = make(p)
+        if err: return None, err
     r = call("POST", f"{UID}/media_publish", creation_id=cid)
     if "error" in r: return None, r["error"].get("message")
     return r["id"], None
@@ -75,6 +87,7 @@ def main():
                 break                                    # daily cap hit; try next hour
             continue
         p[str(it["n"])] = {"media_id": mid, "at": datetime.now(timezone.utc).isoformat()}
+        if "song" in it: p[str(it["n"])]["song"] = it["song"]
         json.dump(p, open(f"{D}/posted.json", "w"), indent=1)
         print(f"n={it['n']} posted {mid}")
 
