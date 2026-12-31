@@ -1,54 +1,16 @@
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AhcPqeEktfG5Uga_P4qVOaG'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AOQLCquKBWrrdP0hRBpxL_c'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'A_Y2jJsjUinR2SOxu4pqJEz'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AWVm689od6B8Co6NeBUfzvr'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AiPEccMGBoh97VCrhme3sRy'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'A3W181q4zgZLy-ONrpcnAwe'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AD4OK6154z5ELtfstw_bnCR'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Ast48W5oLJse1mgTw4YU-hr'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Ao6-bunrFoE1PGOpYF8unib'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'ADv-1gzgY9uuqSIEI6ZG8h1'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AYcjGPhAgFHCWIhMyvd2lIS'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'A3sL0PMdrXGZzszRs7osHR6'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AvSi1yieu7T1VCe4_KG5659'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AHUwvl1XC60uwJgNpWVE-7h'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AvWJU61x8T-8Ve62pf6ZbTn'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AxMoEVmUj9zQvKols8LK2k8'}
-queue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Avcl0zLvKXwFmhIDeXMYSYP'}
+{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AA_f1ra3XOSSBhcIZc9vs_n'}
+330 ["{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AcrJfPq7oq30TmrVg0tHNVl'}", "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AR9TW9Vnc4R_avfzRBYdTdY'}"]
 
-## queue 405 posts, 0 read
+## queue 330 posts, 0 read
 hour UTC: {}
 day: {}
 TOP
 BEST HOLD
 SPEAKER
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Auo-4EHhUY26LfwKDFpCXJV'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'ACDuKzeE7_x6sTWLK0mrYgP'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AgmUaOAKpsPZ0ltpPomkVFP'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Alw89MwYmhdIkNXTotRQC8C'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'ARnUYF2oeOFTVwrUHVIOwcz'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'A1vp1ImUlsqZDFNFcmAPYKE'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'A6yK8m0dHDix8-OONrscJKp'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AQKsypCIeUnGvhZ9FeC39mS'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AM_s3hgcvgQPLDhG0_QEKka'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Ay6WT9yU4N0ZdNqoGRUPie3'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'A3N9cwgIAWKrgF7p7ysicaW'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AZ8_2j662hGi8OG7qNgJDrq'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Al2RnG2yG4FdmfifU4ulqrZ'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Ay6M1y7upz8UJCQDAIiDQF3'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AnkfTbCHWJ3UTNE0kVnIGra'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AZk0Ge1Pk_DIDwTaJQY2ajk'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AKKHS5k4KJstppaJjJXG4RK'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Ao9VCp9h2HMbmopGHWz7BEq'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'Az_2FiaoVQiYX3s0q3lmWea'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AExIcmOWaLYI2gCWR_l5xS8'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'A2jD76xArOfIgOw_5OrOhwf'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AxEmidsgRfFZ2H0xQ9mc41A'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AMpBK_troxkphOn_5xMwGVf'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AYtFt0bsJGWLpMG39FbnDgu'}
-qqueue {'message': 'The ids query parameter is deprecated in v26.0+.', 'type': 'FacebookApiException', 'code': 100, 'fbtrace_id': 'AelgsqL8K3c5qG7uY1LZZ-V'}
+{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A1AVAN0_9dwwun5le9yEbvN'}
+330 ["{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Av6BIwoni6fmfihsUtc4ZsM'}", "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AkpTjgecxL2sruBfqEvuziT'}"]
 
-## qqueue 617 posts, 0 read
+## qqueue 330 posts, 0 read
 hour UTC: {}
 day: {}
 TOP
