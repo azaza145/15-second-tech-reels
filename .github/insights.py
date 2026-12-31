@@ -1,6 +1,10 @@
 import json,os,re,urllib.parse,urllib.request,collections,statistics as st
 from datetime import datetime,timedelta,timezone
 B="https://graph.facebook.com/v25.0/"
+def one(tok,i,m):
+    k=dict(access_token=tok,fields=f"permalink,insights.metric({m})")
+    try: return json.load(urllib.request.urlopen(B+i+"?"+urllib.parse.urlencode(k),timeout=60))
+    except urllib.error.HTTPError as e: return json.loads(e.read() or b"{}")
 def get(tok,**k):
     k["access_token"]=tok
     try: return json.load(urllib.request.urlopen(B+"?"+urllib.parse.urlencode(k),timeout=90))
@@ -18,9 +22,14 @@ for q,tok in(("queue",os.environ["T1"]),("qqueue",os.environ["T2"])):
     S={str(i["n"]):i for i in json.load(open(q+"/schedule.json"))};P=json.load(open(q+"/posted.json"))
     L=[(n,v) for n,v in P.items() if isinstance(v,dict) and v.get("at","")>cut and n in S]
     R=[]
-    for a in range(0,len(L),25):
-        c=L[a:a+25];d=get(tok,ids=",".join(v["media_id"] for _,v in c),fields=f"permalink,insights.metric({M})")
-        if d.get("error"): print(q,str(d["error"]).replace(tok,"***")[:300]); d={}
+    from concurrent.futures import ThreadPoolExecutor
+    L=L[-330:];c=L
+    t=one(tok,L[0][1]["media_id"],M)
+    if t.get("error"): print(str(t["error"]).replace(tok,"***")[:300]); M=M.replace(",reels_skip_rate","")
+    with ThreadPoolExecutor(8) as ex: D=list(ex.map(lambda x:one(tok,x[1]["media_id"],M),c))
+    er=[str(x["error"]).replace(tok,"***")[:200] for x in D if x.get("error")];print(len(er),er[:2])
+    d={v["media_id"]:x for (n,v),x in zip(c,D)}
+    if 1:
         for n,v in c:
             x=d.get(v["media_id"])
             if not x or "insights" not in x: continue
