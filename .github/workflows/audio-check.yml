@@ -1,8 +1,8 @@
-name: Check Instagram song library (posts nothing)
+name: Read reel statistics (posts nothing)
 on:
   push:
-    branches: ["claude/audio-check"]
-    paths: [".github/audio-check.py"]
+    branches: ["claude/insights"]
+    paths: [".github/insights.py"]
 permissions:
   contents: write
 jobs:
@@ -10,11 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: .github }
+        with: { ref: main, sparse-checkout: "queue\nqqueue", path: m }
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github, path: b }
       - run: |
-          python3 .github/audio-check.py > .github/audio-result.txt
+          (cd m && python3 ../b/.github/insights.py) > r.txt 2>&1 || true
+          cd b; mv ../r.txt .github/insights.txt
           git config user.name reels-bot; git config user.email reels-bot@users.noreply.github.com
-          git add .github/audio-result.txt && git commit -qm "Song library check result" && git push
+          git add .github/insights.txt && git commit -qm "Reel statistics" && git push
         env:
           T1: ${{ secrets.IG_TOKEN_15 || secrets.IG_TOKEN }}
           T2: ${{ secrets.IG_TOKEN_M || secrets.IG_TOKEN_Q }}
